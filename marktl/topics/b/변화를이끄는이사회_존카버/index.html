@@ -1,0 +1,650 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>변화를 이끄는 이사회 — 존 카버 (나남출판, 아름다운재단 나눔북스 15) — 주제·북노트 위키</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:wght@400;600;700&family=Gowun+Batang:wght@400;700&display=swap');
+:root{
+  --bg:#f7f6f1; --surface:#fdfdfa; --surface2:#e9eadf;
+  --ink:#232520; --muted:#62625a; --meta:#a0a093;
+  --line:color-mix(in srgb,#232520 14%,transparent);
+  --line-soft:color-mix(in srgb,#232520 8%,transparent);
+  --accent:#5f7049; --accent-deep:#3d4a2e; --accent-tint:#e2e6d5; --accent-ink:#fdfdfa;
+  --acc2:#c67139; --acc2-deep:#8f4e22; --acc2-tint:#f3ded0;
+  --font-display:"Caprasimo",system-ui,sans-serif;
+  --font-serif:"Gowun Batang","AppleMyungjo",Batang,Georgia,serif;
+  --font-sans:"Figtree",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",sans-serif;
+  --r-sm:8px; --r-md:16px; --r-lg:28px;
+  --shadow:0 1px 2px color-mix(in srgb,#2b2c27 12%,transparent);
+  --shadow-md:0 3px 10px color-mix(in srgb,#2b2c27 14%,transparent);
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#232420; --surface:#2a2c26; --surface2:#30322b;
+  --ink:#f0f0e8; --muted:color-mix(in srgb,#f0f0e8 75%,transparent);
+  --meta:color-mix(in srgb,#f0f0e8 48%,transparent);
+  --line:color-mix(in srgb,#f0f0e8 14%,transparent);
+  --line-soft:color-mix(in srgb,#f0f0e8 8%,transparent);
+  --accent:#a7b98a; --accent-deep:#a7b98a;
+  --accent-tint:color-mix(in srgb,#5f7049 26%,transparent); --accent-ink:#232420;
+  --acc2:#e0a375; --acc2-deep:#e0a375; --acc2-tint:color-mix(in srgb,#c67139 22%,transparent);
+  --shadow:none; --shadow-md:none;
+}}
+:root[data-theme="dark"]{
+  --bg:#232420; --surface:#2a2c26; --surface2:#30322b;
+  --ink:#f0f0e8; --muted:color-mix(in srgb,#f0f0e8 75%,transparent);
+  --meta:color-mix(in srgb,#f0f0e8 48%,transparent);
+  --line:color-mix(in srgb,#f0f0e8 14%,transparent);
+  --line-soft:color-mix(in srgb,#f0f0e8 8%,transparent);
+  --accent:#a7b98a; --accent-deep:#a7b98a;
+  --accent-tint:color-mix(in srgb,#5f7049 26%,transparent); --accent-ink:#232420;
+  --acc2:#e0a375; --acc2-deep:#e0a375; --acc2-tint:color-mix(in srgb,#c67139 22%,transparent);
+  --shadow:none; --shadow-md:none;
+}
+:root[data-theme="light"]{
+  --bg:#f7f6f1; --surface:#fdfdfa; --surface2:#e9eadf;
+  --ink:#232520; --muted:#62625a; --meta:#a0a093;
+  --line:color-mix(in srgb,#232520 14%,transparent);
+  --line-soft:color-mix(in srgb,#232520 8%,transparent);
+  --accent:#5f7049; --accent-deep:#3d4a2e; --accent-tint:#e2e6d5; --accent-ink:#fdfdfa;
+  --acc2-deep:#8f4e22; --acc2-tint:#f3ded0;
+  --shadow:0 1px 2px color-mix(in srgb,#2b2c27 12%,transparent);
+  --shadow-md:0 3px 10px color-mix(in srgb,#2b2c27 14%,transparent);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-sans);
+  line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--accent-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+::selection{background:var(--accent-tint)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--accent-deep);text-transform:uppercase}
+.chip{font-size:11px;font-weight:700;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.chip.cat-t{color:var(--acc2-deep);background:var(--acc2-tint)}
+.chip.cat-b{color:var(--accent-deep);background:var(--accent-tint)}
+
+main{max-width:720px;margin:0 auto;padding:34px 22px 80px}
+header.top{margin-bottom:10px}
+.head-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;
+  margin-bottom:22px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.head-row a{font-size:13px;font-weight:700;white-space:nowrap}
+.meta-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.meta-row .date,.meta-row .author{font-size:12.5px;color:var(--meta);font-variant-numeric:tabular-nums}
+h1.note-title{font-family:var(--font-serif);
+  font-size:clamp(26px,4.4vw,34px);line-height:1.4;margin:14px 0 6px;text-wrap:balance;font-weight:700}
+.pubnote{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0 0;padding:13px 18px;
+  border-radius:var(--r-md);background:var(--surface2);font-size:12.5px;color:var(--muted)}
+.pubnote a{margin-left:auto;font-weight:700;white-space:nowrap}
+article.note{font-family:var(--font-serif);font-size:15px;line-height:1.95}
+article.note h1{display:none}
+article.note h2{font-family:var(--font-serif);font-size:20px;line-height:1.5;margin:34px 0 12px}
+article.note h3{font-family:var(--font-serif);font-size:16.5px;margin:26px 0 8px}
+article.note p{margin:0 0 16px;text-wrap:pretty}
+article.note ul,article.note ol{padding-left:24px;margin:0 0 16px}
+article.note li{margin:4px 0}
+article.note blockquote{margin:0 0 16px;padding:14px 20px;border-left:4px solid var(--acc2);
+  border-radius:0 var(--r-md) var(--r-md) 0;background:var(--acc2-tint);
+  font-size:14.5px;line-height:1.85;color:var(--acc2-deep)}
+article.note blockquote p{margin:0 0 8px} article.note blockquote p:last-child{margin:0}
+article.note table{border-collapse:collapse;margin:18px 0;display:block;overflow-x:auto;max-width:100%;
+  font-family:var(--font-sans);font-size:13.5px;line-height:1.6}
+article.note th,article.note td{border:1px solid var(--line);padding:7px 12px;text-align:left;vertical-align:top}
+article.note th{background:var(--surface2);font-weight:700;white-space:nowrap}
+article.note code{font-family:ui-monospace,Menlo,monospace;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.85em}
+article.note pre{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-sm);padding:14px;overflow-x:auto}
+article.note pre code{border:0;padding:0}
+article.note hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+article.note img{max-width:100%;border-radius:var(--r-sm)}
+a.wl{color:var(--accent-deep);border-bottom:1.5px solid color-mix(in srgb,var(--accent) 45%,transparent);padding-bottom:1px}
+a.wl:hover{color:var(--accent);border-bottom-color:var(--accent)}
+span.wl-dead{color:var(--acc2-deep);border-bottom:1.5px dotted var(--acc2);padding-bottom:1px;cursor:default}
+.footnote{margin-top:36px;border-top:1px solid var(--line);padding-top:10px;
+  font-family:var(--font-sans);font-size:12px;line-height:1.7;color:var(--muted)}
+.footnote hr{display:none}
+.footnote ol{padding-left:20px}
+.tagrow{margin-top:34px;padding-top:14px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:7px}
+.tagrow span{font-size:11.5px;color:var(--meta);background:var(--surface);border:1.5px solid var(--line);border-radius:999px;padding:4px 12px}
+footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;font-size:13px;color:var(--meta)}
+footer a{font-weight:700}
+</style></head><body><main>
+<header class="top">
+  <div class="head-row">
+    <a href="../../">← 주제·북노트 탐색</a>
+    <a href="https://wiki.youngdoctor.kr/marktl/">아카이브 홈</a>
+  </div>
+  <div class="meta-row"><span class="chip cat-b">리더십·일·경영</span><span class="author">존카버</span><span class="date">2026-11-25</span></div>
+  <h1 class="note-title">변화를 이끄는 이사회 — 존 카버 (나남출판, 아름다운재단 나눔북스 15)</h1>
+  <p class="pubnote">✦ 이 노트는 편집된 발행본이 있습니다 — <a href="https://wiki.youngdoctor.kr/marktl/%EB%B3%80%ED%99%94%EB%A5%BC%EC%9D%B4%EB%81%84%EB%8A%94%EC%9D%B4%EC%82%AC%ED%9A%8C_%EC%A1%B4%EC%B9%B4%EB%B2%84/">아카이브 발행본 읽기 →</a></p>
+</header>
+<article class="note">
+<blockquote>
+<p>원제 <em>Boards That Make a Difference</em> 제3판, 구미화 옮김. 부제 「비영리 및 공공기관의 리더십 설계 혁신」. 저자 존 카버는 1970년대 중반 <strong>정책거버넌스(Policy Governance)</strong> 모델을 만든 사람으로, 이 모델은 이름을 딴 「카버화했다(Carverized)」라는 말이 생길 만큼 널리 퍼졌다(p.5). 이 책은 이사회를 조금 낫게 고치는 요령집이 아니라 <strong>이사회가 무엇을 위해 존재하는가</strong>에서 출발해 이사회의 일을 처음부터 다시 설계한다. 📷 표시 전사(표시 306면 · 손글씨 20건) 기반 독서 노트.</p>
+</blockquote>
+<p><strong>한 문장 명제</strong>: 이사회는 「한 단계 높은 사무국」이 아니라 <strong>「한 단계 낮은 주인」</strong>이며, 주인을 대신해 <strong>목적(Ends)을 말하고 수단은 금지선만 그은 뒤</strong> 나머지를 최고경영자에게 통째로 맡기고, 그 결과를 미리 정한 기준으로만 평가해야 한다.</p>
+<blockquote>
+<p>이 노트의 자리
+<a class="wl" href="../../t/%EA%B1%B0%EB%B2%84%EB%84%8C%EC%8A%A4/">거버넌스</a>·<a class="wl" href="../../b/%EC%9E%A5%EB%A1%9C%EC%A7%81%EC%9D%84%EB%8B%A4%EC%8B%9C%EC%83%9D%EA%B0%81%ED%95%98%EB%8B%A4/">장로직을다시생각하다</a>·<span class="wl-dead" title="위키 내부 링크">공동체의_의사결정</span>은 이미 카버의 「거버넌스 실패는 사람이 아니라 <strong>방식</strong>의 문제」를 인용하고 있었지만, 출처가 강의 재인용이라 쪽수가 없었다. 이 노트가 그 <strong>원전 자리</strong>다(p.14).</p>
+</blockquote>
+<hr />
+<h2>요약 — 주제별 상세 정리</h2>
+<h3>1. 거버넌스 실패는 사람이 아니라 「방식」의 문제다</h3>
+<p>카버의 출발점은 진단이다. 이사회에는 똑똑하고 성실한 사람이 앉아 있는데도 이사회는 늘 기대에 못 미친다. 원인은 사람이 아니라 설계다.</p>
+<blockquote>
+<p>거버넌스 실패는 사람의 문제가 아니라 <strong>'방식'</strong>의 문제다. 정확히 말하면, 우리가 보편적으로 받아들이는 거버넌스 방식에 문제가 있다. (p.14) ☆</p>
+<p>문제는 특정 이사회나 이사 한 사람이 어쩌다 한 번 잘못을 저지르는 것이 아니라 똑똑하고 신중한 사람들이 아주 심각하게 잘못된 거버넌스 방식을 꾸준히 보여준다는 점이다. (p.57)</p>
+<p>내 경험에 비춰보면, 대다수 이사회가 하는 일은 대부분 할 필요가 없거나 이사회가 하면 시간 낭비인 일들이다. 반면에 전략적 리더십을 위해 이사회가 해야 할 일은 거의 하지 않는다. (p.14)</p>
+</blockquote>
+<p>드러커도 같은 말을 했다 — 「법적 지위에 상관없이 모든 이사회는 한 가지 공통점이 있다. '제 기능을 하지 못한다는 것.'」(p.54). 카버가 꼽는 <strong>흔한 잘못된 관행</strong>은 다음과 같다(p.57~59).</p>
+<table>
+<thead>
+<tr>
+<th>관행</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>사소한 일에 시간 허비</td>
+<td>큰 질문 대신 작은 안건에 회의를 쓴다</td>
+</tr>
+<tr>
+<td>단기편향</td>
+<td>가장 멀리 볼 수 있는 자리에서 가장 짧게 본다</td>
+</tr>
+<tr>
+<td>사후대응적 태도</td>
+<td>사무국 계획에 수동적으로 반응한다</td>
+</tr>
+<tr>
+<td>검토·재검토·반복 검토</td>
+<td>사무국이 이미 한 일을 돌아보는 데 시간을 쓴다</td>
+</tr>
+<tr>
+<td>최고경영자 흔들기</td>
+<td>최고경영자의 권한과 책임에 「흠집」을 낸다</td>
+</tr>
+<tr>
+<td>불분명한 권한 구분</td>
+<td>이사회와 경영진의 몫이 갈라져 있지 않다</td>
+</tr>
+<tr>
+<td>총체적 과부하</td>
+<td>「이사회는 절대 모든 일을 다 할 수 없으며 그러다가는 중요한 위험신호를 놓칠 수 있다」</td>
+</tr>
+</tbody>
+</table>
+<h4>핵심 인사이트: 처방을 덧대는 것으로는 안 된다</h4>
+<p>그동안의 개선책 — 관여를 늘려라/줄여라, 감시자·치어리더·관리자·기획자·고문·모금가·소통자가 되라(p.61~64) — 은 <strong>상황이 바뀌면 그 자체가 문제가 된다</strong>.</p>
+<blockquote>
+<p>그러나 단편적인 지혜는 그때그때 달리 적용해야 한다는 문제가 있다. (p.65)</p>
+<p>이사회를 개선하기 위한 처방은 보통 당면한 문제나 이사들이 <strong>다른 데서 경험했던 문제</strong>를 <strong>기반</strong>으로 한다. 문제에 기반한 개선책은 굉장히 합리적일 수 있지만 그래도 여전히 핵심을 빗나간다. (p.66)</p>
+</blockquote>
+<p>그래서 카버는 「새로운 페인트와 타이어로 고장 난 자동차를 조금씩 개선해보려는 시도」(p.78)를 버리고 <strong>거버넌스 이론 자체</strong>를 세운다. 책 끝(p.446)에서 그는 같은 비유로 돌아온다 — 모델의 요소 하나만 들여와도 반가운 변화는 생기지만 「타자기를 아무리 고쳐도 워드프로세서가 될 수는 없」다. 기업 거버넌스 강령(캐드버리 보고서, 사베인스-옥슬리법)도 「이론적 바탕이 없는 상태에서… 단편적인 해결책을 하나 더 추가하는 유행」(p.72)이라고 본다.</p>
+<hr />
+<h3>2. 핵심 인사이트: 이사회는 「한 단계 낮은 주인」이다</h3>
+<p>책 전체를 떠받치는 한 개념이다.</p>
+<blockquote>
+<p>사실, 주인과 이사회 관계는 매우 중요해서 올바른 이사회 역할은 '한 단계 높은 사무국'이 아니라 '한 단계 낮은 주인'이라고 설명하는 것이 최선이다. 이 개념 하나만으로도 거버넌스의 성격이 완전히 달라진다. (p.41)</p>
+<p>거버넌스는 한 단계 높은 경영이 아니라 한 단계 낮은 소유권이다. (p.69)</p>
+</blockquote>
+<p>이사회는 「단순한 자원봉사자가 아니다」(p.67) — 자원봉사라는 어감이 리더십을 깎아내린다. 이사회는 <strong>주인을 대신하는 수탁자</strong>다(p.68). 그런데 비영리단체의 주인은 주식회사 주주처럼 보이지 않는다.</p>
+<blockquote>
+<p>이사회가 대리하는 본인은 도덕상의 의미에서 그리고 때때로 법적인 의미에서 거의 눈에 보이지 않고, 대개는 미정이며, 설령 모습을 드러내더라도 희한하게 간헐적으로만 나타난다. (p.70)</p>
+</blockquote>
+<p>카버는 고객·직원·기부자 같은 <strong>이해관계자</strong>와 구분해 <strong>「도덕상의 주인」</strong>을 세운다(p.268).</p>
+<blockquote>
+<p>주인을 판별하는 기준은 이사회가 거래하는 상대인지 여부가 아니라, 그들이 주인임을 부인할 도덕상의 권리가 이사회에 있는지 여부다. (p.270)</p>
+<p>정당한 주인은 이사회가 무시하고 싶어 한다고 해서 그 지위를 잃지 않는다. (p.270)</p>
+</blockquote>
+<p>📝 독자는 이 대목에서 두 번 같은 메모를 남겼다 — p.133 「주인들의 권한」에 화살표를 긋고 <strong>「기독교에서 단체의 주인은 하나님이시다」</strong>, p.268에 <strong>「종교단체 · 선교단체의 주인은 하나님이시다」</strong>. 카버의 틀은 그대로 받으면서 주인의 자리에 하나님을 놓는 읽기다. 그렇게 놓으면 카버의 문장들 — 「이사회는 경영진의 선택을 옹호하는 것이 아니라 주인들의 권한을 대변할 의무가 있다」(p.133), 「정당한 주인은 이사회가 무시하고 싶어 한다고 해서 그 지위를 잃지 않는다」 — 이 그대로 <strong>청지기 신학</strong>의 문장이 된다(<a class="wl" href="../../t/%EC%B2%AD%EC%A7%80%EA%B8%B0/">청지기</a>). 「이사회는 주인이 아니라 청지기 — 권력(Power)이 아닌 위탁(Trusteeship)」이라는 명제가 바로 이 구조다.</p>
+<p>이사회 의사결정의 <strong>특수성</strong>도 여기서 나온다(p.69~70).</p>
+<ul>
+<li>이사회는 책무 사슬의 맨 끝에 있다.</li>
+<li>이사회는 하나의 집단으로 작동하는 개인들의 모임이다 — 「개인이 집단에 속하면 개인의 규율이 흐트러지는 경향이 있다.」</li>
+<li>「관리자는 집단을 감독하는 한 사람인 반면, 이사회는 한 사람을 감독하는 집단이다.」</li>
+</ul>
+<hr />
+<h3>3. 정책 = 가치와 관점 — 네 범주와 「그릇」 구조</h3>
+<p>카버에게 <strong>정책(policy)</strong>은 규정집이 아니라 단체의 <strong>가치와 관점</strong>이다(용어 정리 p.24: 정책=가치=관점).</p>
+<blockquote>
+<p>모든 단체의 본질은 그 단체가 무엇을 믿고, 무엇을 지지하며, 무엇을 얼마나 소중히 여기느냐에 있다. 단체의 말보다는 그 단체가 하는 일에서 효과적으로 신념을 판단할 수 있다. (p.83)</p>
+<p>내 경험에 비춰볼 때 사안별로 하나하나 의사결정을 내리지 않고 가치와 가치평가로 관심을 옮기기만 해도 이사회 리더십에 강력한 변화가 일어난다. (p.85) ✓</p>
+</blockquote>
+<p>이사회 정책은 <strong>목적 하나, 수단 셋</strong>의 네 범주로만 나뉜다(p.94, 101). 「어떤 정책이든… 4개 범주 중 단 하나에만 해당해야 한다」(p.109).</p>
+<table>
+<thead>
+<tr>
+<th>범주</th>
+<th>다루는 것 (p.101)</th>
+<th>다음 단계 결정권자 (p.118)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>목적</strong> (Ends)</td>
+<td>「누구를 위해…, 어느 정도 비용 혹은 상대적인 가치를 들여 인간의 어떤 욕구를 충족시킬 것인가」</td>
+<td>최고경영자</td>
+</tr>
+<tr>
+<td><strong>경영상의 한계</strong> (Executive Limitations)</td>
+<td>「사무국의 수단 선택을 제한하는 한계. 보통 조직의 분별력과 윤리의식 때문에 정한다」</td>
+<td>최고경영자</td>
+</tr>
+<tr>
+<td><strong>경영진에 대한 위임</strong> (Board–Management Delegation)</td>
+<td>「경영진이나 사무국에 권한을 넘기는 방식」</td>
+<td>이사회 의장(CGO)</td>
+</tr>
+<tr>
+<td><strong>이사회 운영 절차</strong> (Governance Process)</td>
+<td>「이사회가 주인을 대변하고, 자체로 활동을 규율하며, 고유의 리더십 업무를 수행하는 방식」</td>
+<td>이사회 의장(CGO)</td>
+</tr>
+</tbody>
+</table>
+<p>여기서 결정적인 구분은 <strong>「이사회 자신의 수단」과 「부하의 수단」을 나눈 것</strong>이다 — 「자신이 직접 사용하는 수단에 관한 정책과 부하직원의 수단에 관한 정책은 이토록 다른 주제라서 반드시 분리되어야 한다」(p.97).</p>
+<h4>크기순으로 포갠 그릇 — 정책원(〈그림 3-4〉)</h4>
+<p>정책은 「크기순으로 겹쳐 놓은 그릇」처럼 큰 가치가 작은 가치를 담는다(p.112, 129).</p>
+<blockquote>
+<p>보다 큰 가치나 관점은 보다 작은 가치나 관점을 논리적으로 담는다. (p.112)</p>
+</blockquote>
+<p>그래서 이사회와 사무국의 경계는 <strong>주제</strong>가 아니라 <strong>깊이</strong>로 그어진다.</p>
+<blockquote>
+<p>이사회와 사무국의 경계는 언제나 이사회 정책이 다루는 가장 구체적 사안 바로 아래다. 그렇다면 이사회가 하는 일과 사무국이 하는 일은 주제 자체가 다른 게 아니라 '같은 주제 안에서의 수준'이 다른 것이다. (p.116)</p>
+</blockquote>
+<p>정책을 만드는 규칙(p.117): ① 범주에서 <strong>가장 포괄적인 사안부터</strong> 해결하고, ② 더 작은 사안으로 가려면 <strong>한 단계씩</strong> 좁혀 가며, ③ 나머지 선택은 최고경영자에게 준다. 위임은 「아래로 내려갈수록 폭이 좁아지는 일련의 층위」(p.333)이고, 이사회 안건으로 적합한 것은 「이미 이사회 정책으로 다뤄진 내용보다 약간 폭이 좁은 사안들」(p.334)이다. 결과물은 사무국 매뉴얼과 구분되는 <strong>「이사회 정책매뉴얼」</strong>(p.120) — 명시성·현용성·문자 그대로의 의미·간결성·포괄성을 갖춘 문서(p.109~111)다.</p>
+<hr />
+<h3>4. 목적(Ends) — 단체가 세상과 주고받는 것</h3>
+<p>카버는 이사회가 시간과 에너지 <strong>대부분</strong>을 목적에 쏟아야 한다고 말한다.</p>
+<blockquote>
+<p>그것은 끊임없이 계속되어야 하는 의무이며, 이사회의 시간과 에너지 대부분을 쏟아야 마땅한 일이다. 이사회가 하는 다른 어떤 일, 심지어 최고경영자를 선택하는 일보다도 더 중요한 일이다. 가치 있는 성과를 산출하는 것만이 단체가 존재해야 하는 유일한 이유가 된다. (p.133)</p>
+</blockquote>
+<p>목적은 <strong>조직 밖</strong>에서 시작한다 — 「한 조직의 이사회 리더십을 위협하는 것은 다른 무엇보다 그 조직 자체다」(p.134). 목적은 단체와 세상의 <strong>교환(exchange)</strong>이며 세 요소로 이뤄진다(p.136).</p>
+<table>
+<thead>
+<tr>
+<th>요소</th>
+<th>질문</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>성과(결과)</td>
+<td>사람들의 삶에 어떤 변화를?</td>
+</tr>
+<tr>
+<td>수혜자</td>
+<td>누구에게?</td>
+</tr>
+<tr>
+<td>비용</td>
+<td>얼마의 비용(상대적 가치)으로?</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>이 단체는 무엇을 위해 존재하는가? 즉, 누구를 위해 어떤 변화를 얼마나 만들어낼 것인가? (p.148)</p>
+</blockquote>
+<p>📝 p.135 「더 넓은 맥락」 옆에 <strong>「외부이사 필요」</strong>. 조직 밖을 보는 감각을 이사회 구성으로 확보하자는 메모이고, p.276에서 다시 나온다(§9).</p>
+<h4>핵심 인사이트: 「목적이 아닌 것은 모두 수단」 — 사명 선언문을 쓰지 않는 이유</h4>
+<blockquote>
+<p>요약해보자. 정책거버넌스 용어로 하면 '목적이 아닌 것은 모두 수단으로 정의한다'. (p.137)</p>
+<p>내 말의 요지는 수단이 중요하지 않다는 게 아니다. 단지 수단과 목적을 혼동하지 말아야 한다는 뜻이다. 수단은 그것을 사용해야 하는 사람들이 가장 잘 판단한다. (p.138)</p>
+</blockquote>
+<p>그래서 카버는 「사명」이라는 말을 거의 쓰지 않는다(p.139~140). 전통적 사명 선언문은 ① 목적과 수단을 섞고, ② 수단까지 넣어 사무국의 창의와 혁신을 막으며, ③ 성과·수혜자·비용으로 이어지는 체계적 문서가 아니기 때문이다. 대신 <strong>「총괄 목적(global ends)」</strong>을 쓴다(p.140~141). 목적을 가장한 수단들도 경계한다 — 「선한 의도나 강력한 논리를 가진 활동들」(p.141), 직원 자격증(p.143), 기술(「도구 환상 tool illusion」, p.146). 총괄 목적 선언문은 「이사회가 단독으로 하는 가장 강력한 행동」(p.149)이며 요건은 철저하게 성과 중심 · 간결성 · 권위 있게 직접 작성 · 수평적 통합 · 적절한 분류 · 수직적 통합 · 질박함이다(p.149~151).</p>
+<p>목적 정책을 만드는 3단계(p.163): ① 가장 포괄적인 표현을 정한다 → ② 성과·수혜자·비용 가운데 어디를 더 구체화할지 정한다 → ③ 분석·정보 수집·토론을 거쳐 그 이하 표현을 고른다. 「장기적 관점에서 목적 정책을 개발하는 것은 장기적인 계획 수립을 위해 이사회가 가장 크게 공헌할 수 있는 부분이다」(p.165).</p>
+<h4>평가 걱정은 목적을 정한 다음에</h4>
+<blockquote>
+<p>역설적이게도, 목적 평가에 관한 때 이른 걱정이 리더십에 엄청난 방해가 될 수 있다. (p.170)</p>
+<p>명쾌하게 평가할 수 없는 것을 판단해야 한다는 두려움 때문에 이사회는 아예 모든 판단을 멀리해버린다. (p.171)</p>
+<p>평가의 무결성은 멋지지만, 무결성이 필수는 아니다. (p.173)</p>
+</blockquote>
+<p>목적 평가는 「활동이 효과적인지」가 아니라 <strong>「비용을 들일 만큼 충분히 효과적인지」</strong>를 본다(p.169). 그리고 성과에 대한 평가는 어차피 「암묵적이고 엉성」하게라도 일어나므로, 이사회의 일은 그것을 「미리 정해놓은 기준에 맞춰 명시적으로」 바꾸는 것이다(p.174).</p>
+<hr />
+<h3>5. 경영상의 한계 — 「하라」가 아니라 「하지 말라」로 통제한다</h3>
+<p>이사회가 사무국 수단에 관심을 두는 이유는 단 하나다.</p>
+<blockquote>
+<p>가장 먼저 사무국 수단에 관한 이사회의 유일한 관심은 그 수단이 효과적이고 분별력을 갖추었으며 <strong>윤리적이어</strong>야 한다는 것이다. (p.98)</p>
+<p>'분별 있고 윤리적이어야 한다는 것 외에, 최고경영자 및 그 아래 단계에서 진행되는 활동은 이사회에게 전혀 중요하지 않다.' (p.188)</p>
+</blockquote>
+<p>그런데 효과성은 수단을 볼 필요가 없다 — 「의도적으로 수단을 보지 않으려고 할 때 가장 잘 평가할 수 있다」(p.188). 남는 것은 분별과 윤리이고, 이것은 <strong>미리, 부정형으로</strong> 정한다.</p>
+<blockquote>
+<p>이사회는 목적에 대해서는 규범적으로 말하더라도, 실행 수단에 관한 한, 절대 용납이 안 되는 것만 분명히 밝히고, 그 외에는 침묵을 지켜야 한다. (p.189)</p>
+<p>최고경영자는 이사회가 금지하지 않은 모든 권한을 갖는다. (p.204)</p>
+<p>이사회가 수단을 규정하는 것은 사람들을 바보로 만드는 반혁신적인 통제 방식이다. (p.191)</p>
+</blockquote>
+<p>승인 방식이 왜 나쁜가 — 이사회는 사무국의 세부를 결코 사무국만큼 알 수 없으므로, 「사무국의 사안을 승인하기만 하는 방식은 이사회를 늘 사무국보다 '한 수 아래' 두는 악수가 된다」(p.194). 「승인 가능성을 시험하는 가장 확실한 방법은 무엇을 '불허'할지 자문해보는 것」(p.187)이다.</p>
+<p>```
+〈그림 5-1·5-2〉 목적과 장벽 (p.222)</p>
+<p>[이사회가 세운 장벽: 무분별 · 비윤리 · 용납 불가]
+   ┌───────────────────────────────────────┐
+   │  상황(s) · 활동(a) · 의사결정(d)      │ ──→  목적(성과)
+   │  … 경영진이 자유롭게 고른다           │
+   └───────────────────────────────────────┘
+   이사회는 ①목적에 못 미치거나 ②장벽을 넘을 때만 반응한다
+```</p>
+<p>맨 꼭대기 정책은 한 줄이다 — 「최고경영자는 무분별하거나 비윤리적인 조직 행동을 일으키거나 허용하면 안 된다」(p.196). 그 아래로 <strong>우려 영역</strong>(p.201)을 한 단계씩 좁혀 간다. 전형적 주제(p.203): 판매업체와의 관계 · 자산보호 · 부채 · 재무상태 · 예산 · 보상과 복리후생 · 이사회에 대한 소통과 지원(〈자료 5-5〉, p.217~218) 등.</p>
+<h4>핵심 인사이트: 예산은 이사회의 가장 중요한 일이 아니다</h4>
+<blockquote>
+<p>예산은 가장 중요한 정책기술서라는 말도 자주 한다. 그 말이 맞을 수도 있지만, 대개는 제대로 표현되지 못한 정책이다. (p.91)</p>
+<p>이사회는 예산에 책임이 있다. 그러나 그 단체가 실제로 사람들을 위해 이뤄내는 성과의 비용 대비 가치에 대한 책임보다 더 무거운 책임은 아니다. 예산은 정말로 이사회의 가장 중요한 업무가 아니다. (p.212)</p>
+</blockquote>
+<p>예산은 「계획」(p.208)이다. 이사회가 통제할 것은 숫자가 아니라 <strong>예산에서 용납할 수 없는 특성</strong>이다. 인사 정책도 같다 — 「대개 한 페이지를 넘지 않는다. 그전에 있었던 인사 정책매뉴얼은 최고경영자의 것이 되어」(p.214). 결과: 「최고경영자에 대한 제한 규정을 사전에, 비교적 적게 정해두면 이사회와 최고경영자 모두의 자유가 확대된다」(p.220).</p>
+<hr />
+<h3>6. 이사회와 최고경영자 — 직원은 단 한 명, 평가는 조직 평가</h3>
+<blockquote>
+<p>조직 내에서 이사회와 최고경영자 사이만큼 중요한 관계는 없다. (p.227)</p>
+</blockquote>
+<p>소제목부터 이렇다 — 「이사회가 고용한 직원은 딱 한 명이다」.</p>
+<blockquote>
+<p>그 직원이 바로 최고경영자다. 나머지는 모두 최고경영자의 직원이다. (p.235)</p>
+</blockquote>
+<p>많은 비영리단체의 고질병은 최고경영자 권한이 <strong>너무 과도하거나 너무 약하다</strong>는 것이다(p.229 ✓). 「만약에 강한 최고경영자가 이사회를 약하게 만들거나, 강한 이사회가 최고경영자를 약하게 만든다면 그 역할은 잘못 설계된 것이다.」 처방은 <strong>한목소리</strong>다 — 「이사회가 하나의 집단으로서 내린 결정만이 총장에게 구속력을 갖는다」(〈자료 6-1〉, p.230). 📝 독자는 〈자료 6-1〉의 「총장」에 동그라미를 치고 <strong>「대표. CEO」</strong>로 바꿔 읽었다.</p>
+<h4>책임(responsibility)과 책무(accountability)</h4>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>책임</th>
+<th>책무</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>뜻</td>
+<td>자기 직무 기여와 법·규정 준수</td>
+<td>아래에서부터 위로 <strong>누적되는</strong> 팀 전체의 결과 (p.234)</td>
+</tr>
+<tr>
+<td>최고경영자</td>
+<td>개인 직무는 문서 관리자보다 어렵지 않을 수 있다</td>
+<td>조직 전체의 결과물과 행동</td>
+</tr>
+<tr>
+<td>이사회가 볼 것</td>
+<td>신경 쓰지 않아도 된다</td>
+<td><strong>이것만</strong> 본다</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>이사회 관점에서 중요한 교훈은 '최고경영자와 이사회 관계가 최고경영자라는 직위의 책임이 아니라 책무를 중심으로 형성되어야 한다'는 것이다. (p.234)</p>
+</blockquote>
+<p>그래서 「이사와 최고경영자는 동료 관계」(p.236)다 — 이사 개인에게는 권한이 없으니 수직이 아니라 수평이다. 의장과 최고경영자 <strong>겸임</strong>은 「"애매함과 복잡함"이 가득한 선택」이고, 비영리·공공기관은 두 기능을 다른 사람이 맡을 때 가장 잘 운영된다(p.231~232).</p>
+<h4>정보 세 가지와 평가의 두 요소</h4>
+<table>
+<thead>
+<tr>
+<th>정보 유형 (p.238~240)</th>
+<th>성격</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>의사결정 정보</td>
+<td>판단이 담기지 않은, 미래지향</td>
+</tr>
+<tr>
+<td>평가 정보</td>
+<td>이사회가 미리 내린 지시가 지켜지는지 — 과거지향</td>
+</tr>
+<tr>
+<td>부수적 정보</td>
+<td>둘 다 아닌 것. 「이사회가 엄격한 평가를 이미 완수한 것으로 착각하게 만들 수 있다는 게 함정」</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>이사가 흔히 저지르는 어리석은 행동은 "진행되는 모든 일을 알기" 원하는 것이다. (p.240)</p>
+</blockquote>
+<p>평가(모니터링)는 「언제나 현실과 정책을 비교하는 '평가'」이며 「미리 밝혀놓은 기대사항이 없으면 평가도 있을 수 없다」(p.241). 평가에는 <strong>두 요소</strong>가 필요하다 — 최고경영자는 ① 자신의 정책 해석이 합리적임을 증명하고 ② 그 해석이 실현되었다는 증거를 낸다(p.244). 자료는 ① 경영진 보고 ② 외부 감사 ③ 이사의 직접 조사로 얻는다(p.246~248).</p>
+<blockquote>
+<p>조직의 성과와 최고경영자의 성과는 같다. 조직의 성과를 평가하는 것이 곧 최고경영자의 성과를 평가하는 것이다. (p.249)</p>
+<p>최고경영자를 평가하는 목적은 최고경영자의 코치가 되려는 것이 아니다. 사실, 이사회는 최고경영자를 평가할 때 최고경영자를 평가한다는 생각을 전혀 안 하는 것이 가장 좋다. (p.251)</p>
+</blockquote>
+<p>📝 여기서 독자는 멈춘다. 「능력」「성격」에 동그라미를 치고 페이지 위에 이렇게 썼다 — <strong>「기독교 단체의 경우, 이런 목적지향적(?) 관점만(?) 봐도 될까? 성과 · 성품 · 관계.」</strong> 카버는 능력·성격 평가를 「욕구」로 밀어내지만, 교회와 선교단체에서 지도자는 결과만이 아니라 성품과 관계로도 검증된다(딤전 3장의 직분 자격이 대부분 성품이다). 이 긴장은 아래 「미해결 질문」에 남긴다.</p>
+<h4>권고안 관행과 「손수 / 맡겨서」</h4>
+<blockquote>
+<p>조직의 비전이 담긴 장기적 전략적 취지를 논하는데, 최고경영자에게 "우리가 어떻게 결정하길 바라나요?"라고 묻는 것은 리더로서 할 말이 아니다. (p.253)</p>
+</blockquote>
+<p>이사회는 「손수(hands on!)」 할 일 — 연간 업무 계획과 안건, 자체 교육, 거버넌스 전문가 되기, 최고경영자 권한의 한계 설정, 평가 자료로 판단하기 — 과 「맡겨서(hands off!)」 할 일을 가른다(〈자료 6-3〉, p.256). 그렇게 갈라질 때 비로소 「이사회와 최고경영자는 리더십 팀을 이룬다」(p.258). 「팀워크는 책임 소재를 흐리고 뒤죽박죽 만드는 것이 아니다.」 이사회는 절차의 「맨 앞과 맨 끝에만 관여한다」(p.261).</p>
+<hr />
+<h3>7. 이사회의 직무기술서 — 위임할 수 없는 세 가지</h3>
+<blockquote>
+<p>확실히, 스스로를 다스리지 못하는 이사회가 조직 전체를 제대로 이끌기를 바랄 수는 없다. (p.267)</p>
+</blockquote>
+<p>이사회 직무기술서는 활동 목록이 아니라 <strong>산출물</strong>로 쓴다(p.284). 누구에게도 위임할 수 없는 「삼총사」(p.285, 288):</p>
+<table>
+<thead>
+<tr>
+<th>핵심 산출물</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. 주인과 이어지는 연결고리</td>
+<td>단체를 「주인과 연결하는 장치」</td>
+</tr>
+<tr>
+<td>2. 명시적 거버넌스 정책</td>
+<td>네 범주를 이사회가 고른 깊이까지</td>
+</tr>
+<tr>
+<td>3. 만족스러운 조직 성과 보장</td>
+<td>사무국이 정책을 정확히 준수하게 함</td>
+</tr>
+</tbody>
+</table>
+<p>모금·입법 운동은 <strong>선택적 산출물</strong>이다(p.286). 「모금은 하나의 활동이지 성과가 아니다.」 「모금이 이사회의 주요 책임이며 심지어 존재 이유라고 말할지도 모른다. 내 생각은 다르다. … 기부를 해도 될 정도로 가치 있는 단체가 되는 것이 더 중요하다」(p.287).</p>
+<p>이사회의 거버넌스 성과에 대한 책임은 <strong>이사회 자신</strong>에게 있다(p.272~275, 〈자료 7-1〉 오하이오 족부의대).</p>
+<blockquote>
+<p>이런 폭넓은 책임을 받아들이지 않겠다고 하는 이사는 물러나야 한다. (p.272)</p>
+<p>최고경영자가 좋은 이사회를 만들어주기만 기다리는 건 착각에 빠진 이사회나 하는 행동이다. (p.273)</p>
+</blockquote>
+<p>거수기 이사회는 위법이 드러나야 놀란다 — 공개 망신은 없어도 「운전석에 앉아서 졸고 있었다는 자괴감을 견뎌야 한다」(p.273). 주인과의 연결은 같은 주인을 둔 <strong>다른 이사회와 연결</strong>하는 것으로도 이뤄진다 — 「이사회 활동의 25% 이상을 다른 이사회를 상대하는 데 할애해도 지나친 게 아니다」(p.295).</p>
+<hr />
+<h3>8. 임원과 위원회 — 최소주의 · 최고경영자 역할 보호 · 이사회 동일체성</h3>
+<p>이사회를 쪼개는 장치(임원·위원회)는 세 기준으로 본다 — <strong>미니멀리즘, 최고경영자 역할 보호, 이사회 동일체성</strong>(p.301).</p>
+<h4>CGO(최고거버넌스책임자)</h4>
+<p>카버는 이사회 대표자를 가리킬 일반 용어가 없어 <strong>CGO(chief governance officer)</strong>를 만들었다(p.303).</p>
+<blockquote>
+<p>CGO는 기본적으로 이사회가 스스로 정한 업무를 반드시 수행하게 만드는 사람이다. CGO는 그린리프가 주창한 서번트 리더십의 완벽한 예다. (p.304)</p>
+<p>CGO가 최고경영자에게 이사회를 대변하려고 한다면, 그 사람은 불필요한 행동을 하는 것이거나(아무것도 덧붙이지 않는다면) 혹은 권한을 남용하는 것이다(뭔가를 덧붙인다면). (p.305)</p>
+<p>CGO가 이사회를 위해 일하는 것이지 이사회가 CGO를 위해 일하는 것이 아니라는 사실을 기억해야 한다. (p.309)</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>임원</th>
+<th>책임지는 것 (p.308, 312)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CGO(의장)</td>
+<td>이사회 운영 절차의 온전함 — 「이사회가 진행 중인 일의 관리자」</td>
+</tr>
+<tr>
+<td>총무이사</td>
+<td>이사회 문서의 온전함 — 「이사회가 완료한 일의 관리자」</td>
+</tr>
+<tr>
+<td>재무이사</td>
+<td>최고경영자가 있으면 「필요하지도 정당하지도 않다」(p.307)</td>
+</tr>
+</tbody>
+</table>
+<p>📝 겸직을 두고 독자는 묻고 답했다. p.302에 <strong>「이사회 임원 겸직하는 경우는?」</strong> — 그리고 「최고경영자가 총무이사를 겸할 수 있다」에 <strong>「겸직」</strong>, p.306 재무이사 대목에 <strong>「이래서 겸직 가능」</strong>, p.308 총무이사 옆에 <strong>「이사회 서기(총무이사 아래)」</strong>. 카버의 논리(총무이사는 문서 담당, 재무이사는 불필요)에서 실무형 겸직의 근거를 찾는 읽기다.</p>
+<h4>위원회 — 「상습범」은 인사·경영·재무</h4>
+<blockquote>
+<p>이사회 내 위원회는 경영이 아니라 거버넌스 절차를 돕기 위해 만드는 것이다. … 인사, 경영, 재무 위원회가 상습범이다. 이런 위원회들이 선한 의도를 갖고 개입하면 최고경영자 역할이 위태로워진다. (p.314)</p>
+</blockquote>
+<p>📝 이 문장 아래 여백에 화살표로 메모를 남겼다 — 실제로 겪은 이사회에서 이 문제가 많다는 것이다.</p>
+<blockquote>
+<p>이사회 위원회는 이사회 수준에서 일해야지 그보다 낮은 수준의 일을 하면 안 된다. (p.315)</p>
+<p>'이사회가 통일된 정책을 만들 수 있는 유일한 방법은 전체 이사회가 동일체로서 그렇게 하는 것뿐이다.' (p.319)</p>
+</blockquote>
+<p>위원회는 <strong>하위조직이 아니라 사전조직</strong>이다(p.320). 그리고 단일 권고안은 해롭다 — 「오직 한 가지 선택지밖에 없다는 점이 권고안의 본질적인 폐해다」(p.320). 위원회는 「구성이 아니라 기원」으로 소속이 정해진다 — 이사회가 만들면 이사회 소속, 사무국이 만들면 사무국 소속(p.317).</p>
+<table>
+<thead>
+<tr>
+<th>전통 위원회 (p.325~327)</th>
+<th>카버의 판정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>인사위원회</td>
+<td>상설 기구로 둘 이유가 없다</td>
+</tr>
+<tr>
+<td>집행위원회</td>
+<td>전체 이사회를 대신해 결정 — 다른 위원회에 없는 권한, 경계 대상</td>
+</tr>
+<tr>
+<td>프로그램 위원회</td>
+<td>실행 결정에 참여하면 당장 해체. 목적 사전 작업이라면 타당</td>
+</tr>
+<tr>
+<td>재무위원회</td>
+<td>재무 관련 경영상의 한계 조항 몇 개를 만들 때만 도움, 그 뒤엔 할 일이 없다</td>
+</tr>
+<tr>
+<td>후보자지명위원회</td>
+<td>이사회가 정한 자격요건을 들고 일해야 한다(p.402)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3>9. 다양성을 모아 하나로 — 한목소리 원칙</h3>
+<blockquote>
+<p>이사회는 한목소리를 내는 것만큼이나 생각을 다양화하는 것이 중요하다. 관점의 다양성이 약해지면 이사회는 지혜의 풍성함을 잃게 된다. 한목소리 원칙이 약해지면 이사회의 결정이 효과를 발휘할 기회가 사라진다. 어떤 사안에 관해서든, 이사회는 가능한 한 다양한 의견들을 많이 유도한 다음 그것을 하나의 입장으로 의결해내야 한다. (p.378)</p>
+</blockquote>
+<p>📝 이 단락 아래 — <strong>「사도행전 15장 / 많은 다툼과 변론」</strong>. 예루살렘 공의회가 「많은 변론」(행 15:7) 끝에 「성령과 우리는」(15:28) 한목소리로 편지를 보낸 구조를 카버의 원칙에 겹쳐 읽은 것이다. 이는 <span class="wl-dead" title="위키 내부 링크">공동체의_의사결정</span>에서 이미 「이사회 3대 기능 = 듣기·분별·변화」로 풀었던 그 본문이다(<span class="wl-dead" title="위키 내부 링크">행15</span>).</p>
+<p>카버가 경계하는 것은 <strong>만장일치 강요</strong>다.</p>
+<blockquote>
+<p>결정을 못 내리고 만장일치를 고집하는 일은 대개 대립을 피하고 싶은 욕구에서 비롯된다. (p.280)</p>
+<p>사전에 의견일치를 요구하는 것은 평범해지거나 부정행위를 유도하는 방안이다. 쿤츠Koontz (1967)는 만장일치 전통은 목소리 큰 사람들이 "다수에게 횡포를 부릴"(54쪽) 수 있다는 점에서 이사회 효과성에 막대한 위험을 초래한다고 보았다. 표결 후에는 마치 이견이 전혀 없었던 것처럼 단호하게 공식 입장을 밝혀야 한다. (p.382)</p>
+<p>이사회는 최종 권한이 되기를 그만두고 대신 최초의 권한이 된다. (p.381)</p>
+<p>전략적 리더십은 다양성을 끌어안을 만큼 거대하고 다양성으로 더 풍성해질 만큼 지혜롭다. (p.394)</p>
+</blockquote>
+<p>다양성은 <strong>이견이 생기기 전에</strong> 처리 방법을 정해 둬야 다룰 수 있다(p.279). 「이사회 운영 절차가 개인의 전유물이 되기 전에 시간을 들여 건실한 이사회 운영 절차를 설계하는 것이 당혹스러운 대인관계 문제로 인한 부정적 영향을 막는 강력한 보호장치」(p.276). 📝 p.276 「다양성과 역동성」 소제목에 화살표 — <strong>「외부이사 참여로 확보」</strong>(§4의 「외부이사 필요」와 짝).</p>
+<h4>안건과 무검토 승인</h4>
+<blockquote>
+<p>진정으로 이사회의 배타적 권한에 해당하는 사안을 검토 없이 승인하는 것은 직무 유기다. 그러나 경영진의 배타적 권한에 해당하는 사안을 검토 없이 승인하는 것은 직무 유기가 아니다. (p.364)</p>
+</blockquote>
+<p>법·계약 때문에 형식적 승인이 필요한 것은 <strong>동의 안건(consent agenda)</strong>으로 묶어 넘긴다(p.365). 안건은 최고경영자에게 묻지 않고 이사회의 <strong>영구 안건</strong> — ① 주인과의 연결 ② 이사회 정책 표명 ③ 단체 성과의 보장(p.369) — 에서 1년 목표를 세워 끌어낸다. 그러면 회의마다 안건이 오락가락하지 않고, 「당연히 목적을 향해야 할 이사회의 주된 관심이 비교적 덜 중요한 이슈가 가득한 바다로 사라질 가능성이 낮아진다」(p.370). 사안 검토의 세 질문(p.358): 「이 사안은 어떤 정책 범주에 해당하는가?」 → 「그것이 누구의 사안인가?」 → 「이 범주 안에서 이사회가 이미 밝힌 내용은 무엇이며, 당면한 이 문제와 어떻게 연결되는가?」</p>
+<hr />
+<h3>10. 전략적 리더십 — 크게 생각하고, 적게 말하고, 사람을 길러라</h3>
+<p>마지막 장은 지금까지를 종합한다(p.391~).</p>
+<ul>
+<li><strong>사람들에게 미치는 영향에 몰두하라</strong> — 「목적보다 더 신나는 주제는 없다. 목적에 관한 대화가 지루하다면 목적을 만드는 작업이 잘못 설계됐다는 징후로 받아들여야 한다」(p.393). 「목적과의 씨름은 절대 끝나지 않는다」(p.392).</li>
+<li><strong>대담하게 지금보다 커져라</strong> — 「일단 회의실에 둘러앉으면 모두 미래를 건설하는 사람들로 변신해야 한다」(p.396). 리더를 리드하라 — 「대담함이 아래로 전달되어야 한다」(p.397).</li>
+<li><strong>스스로 한 말을 존중하라</strong> — 「한 가지 해결책은 되도록 말을 적게 하는 것이다」(p.399). 새 조치는 늘 기존 정책과 연결해 본다(p.400~401).</li>
+<li><strong>이사 선발과 교육에 투자하라</strong> — 「사람이든 기계든 가진 역량 안에서만 성과를 낼 수 있다」(p.401).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>이사 자격요건 (p.403~405)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. 단체의 목적과 주인에 대한 헌신</td>
+</tr>
+<tr>
+<td>2. 제도와 맥락의 관점에서 접근하는 통합적 사고</td>
+</tr>
+<tr>
+<td>3. 가치와 비전, 장기적 관점을 다루는 능력과 열의</td>
+</tr>
+<tr>
+<td>4. 적극적으로 심의에 참여하는 능력</td>
+</tr>
+<tr>
+<td>5. 기꺼이 위임하여 다른 이들이 결정을 내리게 하려는 의지</td>
+</tr>
+</tbody>
+</table>
+<p>신임 이사 교육은 「현직 이사들이야말로 이 교육을 해줄 최고의 적임자」(p.408)이고, 이사회는 <strong>연습</strong>해야 한다 — 「이사회는 팀으로 활동하는 경우가 드물며, 거버넌스 업무를 위해 만날 뿐 연습을 위해서는 만나지 않는다」(p.410, Chait 외 재인용). 변화의 원칙(p.420~423): 문제해결보다 탁월함을 추구하라 · 「개선하기가 가장 쉽고 좋은 때는 일이 잘 돌아가고 있을 때다」 · 「신뢰가 약한 상황이라면, 가장 먼저 개선해야 할 부분은 그 신뢰 자체가 아니라 명확성과 투명성이다」 · 문제가 생기면 먼저 정책을 들여다보라 · 「거버넌스는 수단임을 잊지 말 것」.</p>
+<blockquote>
+<p>거버넌스를 잘하기는 어렵다. 그러나 가장 어려운 점은 패러다임 전환이다. (p.424)</p>
+</blockquote>
+<h4>저자 스스로 인정하는 한계</h4>
+<blockquote>
+<p>그동안 정책거버넌스 체계를 이용하는 이사회가 그렇지 않은 이사회보다 더 효과적이라는 것을 보여주는 연구는 없었다. (p.431)</p>
+</blockquote>
+<p>카버의 응답은 「거버넌스가 무엇을 위해 존재하는지」에 대한 합의 없이는 효과성 연구가 무의미하다는 것이다(p.432). 「모든 상황에 맞는 모델은 없다」는 비판에는 — 「보편적 원칙을 찾으면 보편적 원칙을 얻게 된다는 것은 놀랄 일이 아니라 감사해야 할 일이다!」(p.434). 규칙은 적지만 「융통성이 없는 것은 사실」(p.435)이라고 인정한다.</p>
+<p>〈자료 12-1〉 책임 있는 거버넌스에 대해 보편적으로 받아들여지는 원칙(p.446) — 독자가 전부 밑줄 친 마지막 정리:</p>
+<ul>
+<li>이사회는 회사에서 최고 권한을 가지며, 그 위에는 주인밖에 없다.</li>
+<li>이사회는 회사에 관한 모든 것에 <strong>책무</strong>가 있다.</li>
+<li>모든 권한과 책무는 개별 이사가 아니라 <strong>집단</strong>으로서의 이사회 전체에 주어진다.</li>
+<li>거버넌스와 경영진의 역할은 그 목적이 다르다.</li>
+<li>이사회의 책무 완수를 위협하지 않는 범위에서, 위임을 극대화해야 한다.</li>
+<li>이사회 성과를 평가할 때는 거버넌스와 경영 둘 다 평가해야 한다.</li>
+</ul>
+<hr />
+<h2>교차점</h2>
+<table>
+<thead>
+<tr>
+<th>연결</th>
+<th>맥락</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a class="wl" href="../../t/%EA%B1%B0%EB%B2%84%EB%84%8C%EC%8A%A4/">거버넌스</a></td>
+<td>각주 2번 「존 카버, Policy Governance 이론」의 원전. 「방식의 문제」(p.14) 쪽수를 여기서 확인할 수 있다</td>
+</tr>
+<tr>
+<td><a class="wl" href="../../b/%EC%9E%A5%EB%A1%9C%EC%A7%81%EC%9D%84%EB%8B%A4%EC%8B%9C%EC%83%9D%EA%B0%81%ED%95%98%EB%8B%A4/">장로직을다시생각하다</a></td>
+<td>진 에드워즈는 장로직을 <strong>해석 방법</strong>의 문제로 보고, 카버는 이사회를 <strong>설계 방식</strong>의 문제로 본다. 둘 다 「사람이 아니라 틀」이라는 같은 진단이다</td>
+</tr>
+<tr>
+<td><span class="wl-dead" title="위키 내부 링크">공동체의_의사결정</span> · <span class="wl-dead" title="위키 내부 링크">행15</span></td>
+<td>강의의 세 단계(사례 → 예루살렘 공의회 → 카버) 가운데 마지막 단계의 원전. p.378 손글씨가 두 축을 직접 잇는다</td>
+</tr>
+<tr>
+<td><span class="wl-dead" title="위키 내부 링크">리처드포스터</span> · <a class="wl" href="../../t/%EA%B6%8C%EB%A0%A5/">권력</a></td>
+<td>포스터는 권력 오남용을, 카버는 권력이 흩어지는 구조(개별 이사·위원회·CGO의 덧붙이기)를 본다. 카버의 「한목소리」는 이사 개인의 권력을 구조적으로 0으로 만든다</td>
+</tr>
+<tr>
+<td><a class="wl" href="../../t/%EC%B2%AD%EC%A7%80%EA%B8%B0/">청지기</a></td>
+<td>「한 단계 낮은 주인」과 「주인은 하나님」(손글씨)이 만나면 이사회 = 청지기 집단이 된다</td>
+</tr>
+<tr>
+<td><span class="wl-dead" title="위키 내부 링크">2020_조샘_선교단체_거버넌스</span> · <a class="wl" href="../../t/%EC%84%A0%EA%B5%90%EB%8B%A8%EC%B2%B4%EC%A1%B0%EC%A7%81%EB%AC%B8%ED%99%94/">선교단체조직문화</a></td>
+<td>선교단체 거버넌스 논의에 카버의 네 범주를 적용해 볼 자리</td>
+</tr>
+<tr>
+<td>서번트 리더십(그린리프)</td>
+<td>카버는 CGO(p.304)와 이사회 전체(p.258·397)를 그린리프의 서번트 리더십으로 설명한다</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>개인 적용 · 미해결 질문</h2>
+<p><strong>적용 — 선교단체·의료선교단체 이사회에서</strong>
+- <strong>이사회 정책매뉴얼부터</strong>: 회의록에 흩어진 결의 대신 네 범주(목적 · 경영상의 한계 · 위임 · 운영 절차) 문서를 만든다. 첫 장은 「이 단체는 누구를 위해 어떤 변화를 얼마의 비용으로」 한 문장.
+- <strong>위원회 점검</strong>: 인사·재무·사업 위원회가 사무국 결정에 들어가 있는지 본다(p.314 손글씨). 들어가 있다면 「사전조직」으로 바꾸거나 정리한다.
+- <strong>사무총장(대표) 평가를 조직 평가로</strong>: 미리 문서로 정한 목적·한계 대비 보고(해석의 합리성 + 실현 증거)로만 평가한다. 다만 성품·관계를 어디에 둘지는 아래 질문.
+- <strong>안건 다이어트</strong>: 영구 안건 세 가지에서 연간 목표를 세우고, 법적 승인 사항은 동의 안건으로 묶는다. 「이 사안은 어떤 범주, 누구의 사안인가」를 회의 첫 질문으로.
+- <strong>한목소리 + 다양성</strong>: 결정 전에는 이견을 일부러 끌어내고, 표결 뒤에는 한 입장으로 말한다. 만장일치를 결의 요건으로 두지 않는다 — 행 15장의 「많은 변론」 뒤의 「성령과 우리는」.
+- <strong>외부이사</strong>(p.135·276 손글씨): 조직 밖의 시야를 이사회 구성으로 확보한다.</p>
+<p><strong>미해결 질문</strong>
+- <strong>주인이 하나님일 때 「주인과의 연결」은 무엇인가?</strong> 카버의 첫째 산출물(주인과의 연결고리)을 선교단체에서는 기도·분별·말씀 앞의 숙의로 번역해야 하는가, 아니면 회원·후원자·현장 같은 「보이는 대리인」을 따로 세워야 하는가?
+- <strong>성과만으로 평가해도 되는가?</strong>(p.251 손글씨) 카버는 능력·성격 평가를 밀어내지만, 기독교 공동체의 지도자는 성품과 관계로 검증된다. 성품·관계를 ① 경영상의 한계(「…하지 않는다」)로 넣을 것인가, ② 별도의 목양 영역으로 둘 것인가?
+- <strong>겸직의 경계</strong>: 최고경영자가 총무이사(서기)를 겸하는 것은 카버 논리상 가능해 보인다(p.302·306 손글씨). 그러나 대표가 이사를 겸하는 경우(투표권을 가진 최고경영자)는 「이사와 최고경영자는 동료」(p.236)라는 구조와 어떻게 맞물리는가?
+- <strong>카버의 「한목소리」와 예루살렘 공의회의 「성령과 우리는」은 같은가?</strong> 카버는 절차(표결)로 하나가 되고, 공의회는 분별로 하나가 된다. 표결로 끝난 결정에 영적 합의의 무게를 기대할 수 있는가?
+- <strong>효과성 근거의 부재</strong>(p.431): 저자도 인정하듯 정책거버넌스가 더 낫다는 실증 연구가 없다. 우리 단체에 들일 때 무엇을 성공 지표로 삼을 것인가?</p>
+<hr />
+</article>
+<div class="tagrow"><span>#discipline/거버넌스</span><span>#domain/비영리경영</span><span>#정책거버넌스</span><span>#이사회</span><span>#위임</span><span>#책무</span><span>#최고경영자</span><span>#위원회</span><span>#서번트리더십</span></div>
+<footer>
+  <span>Obsidian LLM 위키 노트 원문 (자동 변환)</span>
+  <a href="../../">주제·북노트 탐색 →</a>
+</footer>
+</main></body></html>
