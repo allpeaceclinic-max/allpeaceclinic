@@ -1,0 +1,397 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>이사회 자가 평가표 — 『좋은 일을 멋지게 멋진 일을 바르게』 부록-1 — 주제·북노트 위키</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:wght@400;600;700&family=Gowun+Batang:wght@400;700&display=swap');
+:root{
+  --bg:#f7f6f1; --surface:#fdfdfa; --surface2:#e9eadf;
+  --ink:#232520; --muted:#62625a; --meta:#a0a093;
+  --line:color-mix(in srgb,#232520 14%,transparent);
+  --line-soft:color-mix(in srgb,#232520 8%,transparent);
+  --accent:#5f7049; --accent-deep:#3d4a2e; --accent-tint:#e2e6d5; --accent-ink:#fdfdfa;
+  --acc2:#c67139; --acc2-deep:#8f4e22; --acc2-tint:#f3ded0;
+  --font-display:"Caprasimo",system-ui,sans-serif;
+  --font-serif:"Gowun Batang","AppleMyungjo",Batang,Georgia,serif;
+  --font-sans:"Figtree",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",sans-serif;
+  --r-sm:8px; --r-md:16px; --r-lg:28px;
+  --shadow:0 1px 2px color-mix(in srgb,#2b2c27 12%,transparent);
+  --shadow-md:0 3px 10px color-mix(in srgb,#2b2c27 14%,transparent);
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#232420; --surface:#2a2c26; --surface2:#30322b;
+  --ink:#f0f0e8; --muted:color-mix(in srgb,#f0f0e8 75%,transparent);
+  --meta:color-mix(in srgb,#f0f0e8 48%,transparent);
+  --line:color-mix(in srgb,#f0f0e8 14%,transparent);
+  --line-soft:color-mix(in srgb,#f0f0e8 8%,transparent);
+  --accent:#a7b98a; --accent-deep:#a7b98a;
+  --accent-tint:color-mix(in srgb,#5f7049 26%,transparent); --accent-ink:#232420;
+  --acc2:#e0a375; --acc2-deep:#e0a375; --acc2-tint:color-mix(in srgb,#c67139 22%,transparent);
+  --shadow:none; --shadow-md:none;
+}}
+:root[data-theme="dark"]{
+  --bg:#232420; --surface:#2a2c26; --surface2:#30322b;
+  --ink:#f0f0e8; --muted:color-mix(in srgb,#f0f0e8 75%,transparent);
+  --meta:color-mix(in srgb,#f0f0e8 48%,transparent);
+  --line:color-mix(in srgb,#f0f0e8 14%,transparent);
+  --line-soft:color-mix(in srgb,#f0f0e8 8%,transparent);
+  --accent:#a7b98a; --accent-deep:#a7b98a;
+  --accent-tint:color-mix(in srgb,#5f7049 26%,transparent); --accent-ink:#232420;
+  --acc2:#e0a375; --acc2-deep:#e0a375; --acc2-tint:color-mix(in srgb,#c67139 22%,transparent);
+  --shadow:none; --shadow-md:none;
+}
+:root[data-theme="light"]{
+  --bg:#f7f6f1; --surface:#fdfdfa; --surface2:#e9eadf;
+  --ink:#232520; --muted:#62625a; --meta:#a0a093;
+  --line:color-mix(in srgb,#232520 14%,transparent);
+  --line-soft:color-mix(in srgb,#232520 8%,transparent);
+  --accent:#5f7049; --accent-deep:#3d4a2e; --accent-tint:#e2e6d5; --accent-ink:#fdfdfa;
+  --acc2-deep:#8f4e22; --acc2-tint:#f3ded0;
+  --shadow:0 1px 2px color-mix(in srgb,#2b2c27 12%,transparent);
+  --shadow-md:0 3px 10px color-mix(in srgb,#2b2c27 14%,transparent);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-sans);
+  line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--accent-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+::selection{background:var(--accent-tint)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--accent-deep);text-transform:uppercase}
+.chip{font-size:11px;font-weight:700;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.chip.cat-t{color:var(--acc2-deep);background:var(--acc2-tint)}
+.chip.cat-b{color:var(--accent-deep);background:var(--accent-tint)}
+
+main{max-width:720px;margin:0 auto;padding:34px 22px 80px}
+header.top{margin-bottom:10px}
+.head-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;
+  margin-bottom:22px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.head-row a{font-size:13px;font-weight:700;white-space:nowrap}
+.meta-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.meta-row .date,.meta-row .author{font-size:12.5px;color:var(--meta);font-variant-numeric:tabular-nums}
+h1.note-title{font-family:var(--font-serif);
+  font-size:clamp(26px,4.4vw,34px);line-height:1.4;margin:14px 0 6px;text-wrap:balance;font-weight:700}
+.pubnote{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0 0;padding:13px 18px;
+  border-radius:var(--r-md);background:var(--surface2);font-size:12.5px;color:var(--muted)}
+.pubnote a{margin-left:auto;font-weight:700;white-space:nowrap}
+article.note{font-family:var(--font-serif);font-size:15px;line-height:1.95}
+article.note h1{display:none}
+article.note h2{font-family:var(--font-serif);font-size:20px;line-height:1.5;margin:34px 0 12px}
+article.note h3{font-family:var(--font-serif);font-size:16.5px;margin:26px 0 8px}
+article.note p{margin:0 0 16px;text-wrap:pretty}
+article.note ul,article.note ol{padding-left:24px;margin:0 0 16px}
+article.note li{margin:4px 0}
+article.note blockquote{margin:0 0 16px;padding:14px 20px;border-left:4px solid var(--acc2);
+  border-radius:0 var(--r-md) var(--r-md) 0;background:var(--acc2-tint);
+  font-size:14.5px;line-height:1.85;color:var(--acc2-deep)}
+article.note blockquote p{margin:0 0 8px} article.note blockquote p:last-child{margin:0}
+article.note table{border-collapse:collapse;margin:18px 0;display:block;overflow-x:auto;max-width:100%;
+  font-family:var(--font-sans);font-size:13.5px;line-height:1.6}
+article.note th,article.note td{border:1px solid var(--line);padding:7px 12px;text-align:left;vertical-align:top}
+article.note th{background:var(--surface2);font-weight:700;white-space:nowrap}
+article.note code{font-family:ui-monospace,Menlo,monospace;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.85em}
+article.note pre{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-sm);padding:14px;overflow-x:auto}
+article.note pre code{border:0;padding:0}
+article.note hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+article.note img{max-width:100%;border-radius:var(--r-sm)}
+a.wl{color:var(--accent-deep);border-bottom:1.5px solid color-mix(in srgb,var(--accent) 45%,transparent);padding-bottom:1px}
+a.wl:hover{color:var(--accent);border-bottom-color:var(--accent)}
+span.wl-dead{color:var(--acc2-deep);border-bottom:1.5px dotted var(--acc2);padding-bottom:1px;cursor:default}
+.footnote{margin-top:36px;border-top:1px solid var(--line);padding-top:10px;
+  font-family:var(--font-sans);font-size:12px;line-height:1.7;color:var(--muted)}
+.footnote hr{display:none}
+.footnote ol{padding-left:20px}
+.tagrow{margin-top:34px;padding-top:14px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:7px}
+.tagrow span{font-size:11.5px;color:var(--meta);background:var(--surface);border:1.5px solid var(--line);border-radius:999px;padding:4px 12px}
+footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;font-size:13px;color:var(--meta)}
+footer a{font-weight:700}
+</style></head><body><main>
+<header class="top">
+  <div class="head-row">
+    <a href="../../">← 주제·북노트 탐색</a>
+    <a href="https://wiki.youngdoctor.kr/marktl/">아카이브 홈</a>
+  </div>
+  <div class="meta-row"><span class="chip cat-b">리더십·일·경영</span><span class="date">2026-11-28</span></div>
+  <h1 class="note-title">이사회 자가 평가표 — 『좋은 일을 멋지게 멋진 일을 바르게』 부록-1</h1>
+  
+</header>
+<article class="note">
+<blockquote>
+<p>에드가 스토에즈의 비영리 이사 핸드북 부록-1(p.167~172). 이사회 <strong>전체</strong>가 스스로를 7개 영역 29문항 + 10점 총평으로 점검하는 양식이다. 본문의 거버넌스 원칙(존재 목적 → 계획 → 위임 → 평가 → 보고)이 그대로 문항 순서가 되어 있어, 본문 요약을 문항으로 되짚는 용도로도 쓸 수 있다.
+양식 전문은 표시 여부와 상관없이 그대로 옮겼다. 사용자가 밑줄 친 문항은 ✏️로 표시했다.
+책노트: <a class="wl" href="../../b/%EC%A2%8B%EC%9D%80%EC%9D%BC%EC%9D%84%EB%A9%8B%EC%A7%80%EA%B2%8C%EB%A9%8B%EC%A7%84%EC%9D%BC%EC%9D%84%EB%B0%94%EB%A5%B4%EA%B2%8C_%EC%8A%A4%ED%86%A0%EC%97%90%EC%A6%88/">좋은일을멋지게멋진일을바르게_스토에즈</a> · 짝 양식: <a class="wl" href="../../b/%EC%A2%8B%EC%9D%80%EC%9D%BC%EC%9D%84%EB%A9%8B%EC%A7%80%EA%B2%8C%EB%A9%8B%EC%A7%84%EC%9D%BC%EC%9D%84%EB%B0%94%EB%A5%B4%EA%B2%8C_%EC%8A%A4%ED%86%A0%EC%97%90%EC%A6%88_%EB%B6%80%EB%A1%9D3_%EC%9D%B4%EC%82%AC%EA%B0%9C%EC%9D%B8%EC%9E%90%EA%B0%80%ED%8F%89%EA%B0%80%ED%91%9C/">부록-3 이사(개인) 자가 평가표</a></p>
+</blockquote>
+<hr />
+<h2>평가기준</h2>
+<table>
+<thead>
+<tr>
+<th>Ⓐ</th>
+<th>Ⓑ</th>
+<th>Ⓒ</th>
+<th>Ⓓ</th>
+<th>Ⓔ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>매우 동의</td>
+<td>동의</td>
+<td>동의하지 않음</td>
+<td>전혀 동의하지 않음</td>
+<td>잘모르겠음</td>
+</tr>
+</tbody>
+</table>
+<p>각 영역 표 아래에 <strong>설명/의견</strong> 칸(두 줄)이 있다.</p>
+<hr />
+<h2>1. 이사회 멤버십 (p.167)</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>문항</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>우리 이사회 이사들은 업무를 수행하는 데 필요한 모든 기술과 소양을 갖추고 있다.</td>
+<td>✏️</td>
+</tr>
+<tr>
+<td>2</td>
+<td>우리 이사회는 성별, 인종, 지역, 종교의 다양성에서 회원이나 이해관계자를 대표하고 있다.</td>
+<td>✏️</td>
+</tr>
+<tr>
+<td>3</td>
+<td>우리 이사회의 모든 구성원은 사명을 위해 헌신하고 있으며, 시간과 재능 그리고 돈으로 이를 지원한다.</td>
+<td>✏️</td>
+</tr>
+<tr>
+<td>4</td>
+<td>우리는 이사운영위원회를 설치하여 매년 자체평가를 통해 이사회를 운영하고 있으며, 이사회를 건강하게 유지하기 위해 이사후보를 제공하고 있다.</td>
+<td>✏️</td>
+</tr>
+</tbody>
+</table>
+<h2>2. 이사회의 의무 (p.168)</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>문항</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>우리 이사회는 존재하는 목적을 분명히 하고 있다. (비전과 사명)</td>
+<td>✏️</td>
+</tr>
+<tr>
+<td>2</td>
+<td>우리 이사회는 측정 가능한 목표를 가지고 목적을 달성할 수 있는 명확한 계획과 장기전략을 가지고 있다.</td>
+<td>✏️</td>
+</tr>
+<tr>
+<td>3</td>
+<td>우리 계획의 실행은 적절한 지침과 정책을 가지고 경영진이나 위원회에 위임되었다.</td>
+<td>✏️</td>
+</tr>
+<tr>
+<td>4</td>
+<td>계획을 달성하는데 필요한 재정 및 인적 자원은 합리적으로 이용 가능하다고 볼 수 있다.</td>
+<td>✏️</td>
+</tr>
+<tr>
+<td>5</td>
+<td>우리 이사회는 매년 경영진과 함께 프로그램 효율성을 평가한다.</td>
+<td>✏️</td>
+</tr>
+<tr>
+<td>6</td>
+<td>우리는 회원과 이해관계자들에게 정보를 충분히 알리고 있다.</td>
+<td>✏️</td>
+</tr>
+</tbody>
+</table>
+<h2>3. 위원회 운영 (p.169)</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>문항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>우리는 적절한 위원회들을 설치했고, 잘 운영되고 있다.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>우리 위원회들은 명확한 업무분장이 있고, 이사회 업무를 보완하고 있다.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>내가 참여하고 있는 위원회는 이사회가 필요로 하는 기능을 잘 수행하고 있다.</td>
+</tr>
+</tbody>
+</table>
+<h2>4. 이사회 회의 (p.170)</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>문항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>우리 이사회 회의는 질서 있고 생산적이다.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>이사들의 회의 참석률은 양호하다.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>회의 의제는 비전을 위한 시간을 포함하여 사용 가능한 시간을 분배한다.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>회의의 횟수와 소요시간은 적당하다.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>우리 이사회는 활발한 교류가 허용되고, 조화로운 분위기 속에서 진행된다.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>실행 항목들이 잘 처리되고, 제안된 양식으로 제출된다.</td>
+</tr>
+<tr>
+<td>7</td>
+<td>회의 안건 목록은 우리가 이사회 업무를 수행하는 데 필요한 정보를 제공한다.</td>
+</tr>
+<tr>
+<td>8</td>
+<td>회의록은 우리 이사회에서 어떤 일이 일어나는지 정확하게 기록한다.</td>
+</tr>
+</tbody>
+</table>
+<h2>5. 이사회와 실무대표(CEO)와의 관계 (p.171) ✏️</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>문항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>이사회와 실무대표(CEO)와의 관계는 신뢰와 상호 존중이 바탕이 된다.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>우리 조직의 대표는 분명한 업무분장을 갖고 있다.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>이사회는 매년 대표와의 관계를 평가한다.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>이사회는 간섭 없이 대표를 위한 안내와 지원을 제공한다.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>대표는 이사회가 업무를 수행하는 데 필요한 정보를 제공한다.</td>
+</tr>
+</tbody>
+</table>
+<h2>6. 법률과 재무 (p.171) ✏️</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>문항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>우리는 비교 가능한 중간보고 예산이 있다.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>우리는 이사들과 임원들의 책임으로부터 이사들을 보호하는 내규조항을 가지고 있다.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>우리는 필요에 따라 후속조치로 매년 독립적인 재정 감사를 한다.</td>
+</tr>
+</tbody>
+</table>
+<h2>7. 거버넌스 수행에 대한 전체 이사회 평가 (p.172) ✏️</h2>
+<p>전반적인 이사회 운영에 관해 10점 만점 기준으로 평가하라.</p>
+<table>
+<thead>
+<tr>
+<th>⑩</th>
+<th>⑨</th>
+<th>⑧</th>
+<th>⑦</th>
+<th>⑥</th>
+<th>⑤</th>
+<th>④</th>
+<th>③</th>
+<th>②</th>
+<th>①</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>기타 제안사항 / 개선사항</strong> (두 줄)</p>
+<p>이름: ________ 일자: ____년 ____월 ____일</p>
+<hr />
+<h2>읽으며 따져 볼 것</h2>
+<ul>
+<li><strong>밑줄의 무게중심.</strong> 표시는 「멤버십」 4문항과 「의무」 6문항 전부, 그리고 CEO 관계·법률과 재무·전체 평가의 <strong>제목</strong>에 몰려 있다. 위원회 운영과 회의 진행 문항에는 표시가 없다. 이 양식에서 사용자가 붙든 것은 「회의를 어떻게 하나」보다 「이사회가 누구로 이루어지고 무엇을 책임지나」 쪽이다.</li>
+<li><strong>「이사회의 의무」 6문항은 본문 원칙의 압축판이다.</strong> 목적(비전·사명) → 측정 가능한 목표와 장기전략 → 지침·정책을 붙인 위임 → 자원 → 연 1회 효율성 평가 → 이해관계자 보고. <a class="wl" href="../../b/%EB%B3%80%ED%99%94%EB%A5%BC%EC%9D%B4%EB%81%84%EB%8A%94%EC%9D%B4%EC%82%AC%ED%9A%8C_%EC%A1%B4%EC%B9%B4%EB%B2%84/">카버</a>의 「목적을 말하고, 수단은 금지선만 긋고, 미리 정한 기준으로 평가한다」와 같은 골격이지만, 스토에즈는 문항 2의 「명확한 계획과 장기전략」을 이사회가 직접 갖는 것으로 적는다 — 카버라면 계획은 경영진의 수단으로 넘길 대목이다.</li>
+<li><strong>멤버십 2번(다양성)은 한국 선교단체에 그대로 옮기기 어렵다.</strong> 「성별, 인종, 지역, 종교」 가운데 종교 다양성은 신앙고백을 전제로 한 단체의 이사회와 맞지 않는다. 옮겨 쓸 때는 「성별·세대·지역·직역·현장 경험」 같은 축으로 바꾸는 편이 실제적이다.</li>
+<li><strong>멤버십 4번은 두 가지 일을 한 문항에 묶었다</strong> — 이사운영위원회의 연례 자체평가와 이사후보 공급. 쓸 때 둘로 나누면 응답이 선명해진다.</li>
+<li><strong>법률과 재무 2번(이사 보호 내규)</strong> 은 한국 비영리 법인 정관에는 드문 조항이다. 이사 책임 면책·보험을 정관이나 내규로 두고 있는지 확인할 거리다.</li>
+<li><strong>「잘모르겠음」(Ⓔ)이 많은 영역이 곧 이사회 정보 흐름의 구멍이다.</strong> 이 양식은 점수보다 Ⓔ의 분포를 보는 쪽이 쓸모 있다.</li>
+</ul>
+<h2>적용</h2>
+<ul>
+<li>인터서브·누가회 이사회의 연말 자체평가 양식 초안으로 바로 쓸 수 있다. 문항 그대로 쓰되 멤버십 2번(다양성 축)과 4번(분리)만 손보면 된다.</li>
+<li>개인용 <a class="wl" href="../../b/%EC%A2%8B%EC%9D%80%EC%9D%BC%EC%9D%84%EB%A9%8B%EC%A7%80%EA%B2%8C%EB%A9%8B%EC%A7%84%EC%9D%BC%EC%9D%84%EB%B0%94%EB%A5%B4%EA%B2%8C_%EC%8A%A4%ED%86%A0%EC%97%90%EC%A6%88_%EB%B6%80%EB%A1%9D3_%EC%9D%B4%EC%82%AC%EA%B0%9C%EC%9D%B8%EC%9E%90%EA%B0%80%ED%8F%89%EA%B0%80%ED%91%9C/">부록-3</a>과 한 번에 돌리고, 같은 영역(회의·위원회·전체 평가)에서 「이사회 전체 점수」와 「개인 점수」가 어긋나는 곳을 함께 본다.</li>
+</ul>
+</article>
+<div class="tagrow"><span>#discipline/거버넌스</span><span>#domain/비영리경영</span><span>#이사회</span><span>#자가평가</span><span>#점검표</span></div>
+<footer>
+  <span>Obsidian LLM 위키 노트 원문 (자동 변환)</span>
+  <a href="../../">주제·북노트 탐색 →</a>
+</footer>
+</main></body></html>
