@@ -1,0 +1,507 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>사막에 자두나무가 자란다 — 나오미 리드 (앵커) — 주제·북노트 위키</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:wght@400;600;700&family=Gowun+Batang:wght@400;700&display=swap');
+:root{
+  --bg:#f7f6f1; --surface:#fdfdfa; --surface2:#e9eadf;
+  --ink:#232520; --muted:#62625a; --meta:#a0a093;
+  --line:color-mix(in srgb,#232520 14%,transparent);
+  --line-soft:color-mix(in srgb,#232520 8%,transparent);
+  --accent:#5f7049; --accent-deep:#3d4a2e; --accent-tint:#e2e6d5; --accent-ink:#fdfdfa;
+  --acc2:#c67139; --acc2-deep:#8f4e22; --acc2-tint:#f3ded0;
+  --font-display:"Caprasimo",system-ui,sans-serif;
+  --font-serif:"Gowun Batang","AppleMyungjo",Batang,Georgia,serif;
+  --font-sans:"Figtree",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",sans-serif;
+  --r-sm:8px; --r-md:16px; --r-lg:28px;
+  --shadow:0 1px 2px color-mix(in srgb,#2b2c27 12%,transparent);
+  --shadow-md:0 3px 10px color-mix(in srgb,#2b2c27 14%,transparent);
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#232420; --surface:#2a2c26; --surface2:#30322b;
+  --ink:#f0f0e8; --muted:color-mix(in srgb,#f0f0e8 75%,transparent);
+  --meta:color-mix(in srgb,#f0f0e8 48%,transparent);
+  --line:color-mix(in srgb,#f0f0e8 14%,transparent);
+  --line-soft:color-mix(in srgb,#f0f0e8 8%,transparent);
+  --accent:#a7b98a; --accent-deep:#a7b98a;
+  --accent-tint:color-mix(in srgb,#5f7049 26%,transparent); --accent-ink:#232420;
+  --acc2:#e0a375; --acc2-deep:#e0a375; --acc2-tint:color-mix(in srgb,#c67139 22%,transparent);
+  --shadow:none; --shadow-md:none;
+}}
+:root[data-theme="dark"]{
+  --bg:#232420; --surface:#2a2c26; --surface2:#30322b;
+  --ink:#f0f0e8; --muted:color-mix(in srgb,#f0f0e8 75%,transparent);
+  --meta:color-mix(in srgb,#f0f0e8 48%,transparent);
+  --line:color-mix(in srgb,#f0f0e8 14%,transparent);
+  --line-soft:color-mix(in srgb,#f0f0e8 8%,transparent);
+  --accent:#a7b98a; --accent-deep:#a7b98a;
+  --accent-tint:color-mix(in srgb,#5f7049 26%,transparent); --accent-ink:#232420;
+  --acc2:#e0a375; --acc2-deep:#e0a375; --acc2-tint:color-mix(in srgb,#c67139 22%,transparent);
+  --shadow:none; --shadow-md:none;
+}
+:root[data-theme="light"]{
+  --bg:#f7f6f1; --surface:#fdfdfa; --surface2:#e9eadf;
+  --ink:#232520; --muted:#62625a; --meta:#a0a093;
+  --line:color-mix(in srgb,#232520 14%,transparent);
+  --line-soft:color-mix(in srgb,#232520 8%,transparent);
+  --accent:#5f7049; --accent-deep:#3d4a2e; --accent-tint:#e2e6d5; --accent-ink:#fdfdfa;
+  --acc2-deep:#8f4e22; --acc2-tint:#f3ded0;
+  --shadow:0 1px 2px color-mix(in srgb,#2b2c27 12%,transparent);
+  --shadow-md:0 3px 10px color-mix(in srgb,#2b2c27 14%,transparent);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-sans);
+  line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--accent-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+::selection{background:var(--accent-tint)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--accent-deep);text-transform:uppercase}
+.chip{font-size:11px;font-weight:700;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.chip.cat-t{color:var(--acc2-deep);background:var(--acc2-tint)}
+.chip.cat-b{color:var(--accent-deep);background:var(--accent-tint)}
+
+main{max-width:720px;margin:0 auto;padding:34px 22px 80px}
+header.top{margin-bottom:10px}
+.head-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;
+  margin-bottom:22px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.head-row a{font-size:13px;font-weight:700;white-space:nowrap}
+.meta-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.meta-row .date,.meta-row .author{font-size:12.5px;color:var(--meta);font-variant-numeric:tabular-nums}
+h1.note-title{font-family:var(--font-serif);
+  font-size:clamp(26px,4.4vw,34px);line-height:1.4;margin:14px 0 6px;text-wrap:balance;font-weight:700}
+.pubnote{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0 0;padding:13px 18px;
+  border-radius:var(--r-md);background:var(--surface2);font-size:12.5px;color:var(--muted)}
+.pubnote a{margin-left:auto;font-weight:700;white-space:nowrap}
+article.note{font-family:var(--font-serif);font-size:15px;line-height:1.95}
+article.note h1{display:none}
+article.note h2{font-family:var(--font-serif);font-size:20px;line-height:1.5;margin:34px 0 12px}
+article.note h3{font-family:var(--font-serif);font-size:16.5px;margin:26px 0 8px}
+article.note p{margin:0 0 16px;text-wrap:pretty}
+article.note ul,article.note ol{padding-left:24px;margin:0 0 16px}
+article.note li{margin:4px 0}
+article.note blockquote{margin:0 0 16px;padding:14px 20px;border-left:4px solid var(--acc2);
+  border-radius:0 var(--r-md) var(--r-md) 0;background:var(--acc2-tint);
+  font-size:14.5px;line-height:1.85;color:var(--acc2-deep)}
+article.note blockquote p{margin:0 0 8px} article.note blockquote p:last-child{margin:0}
+article.note table{border-collapse:collapse;margin:18px 0;display:block;overflow-x:auto;max-width:100%;
+  font-family:var(--font-sans);font-size:13.5px;line-height:1.6}
+article.note th,article.note td{border:1px solid var(--line);padding:7px 12px;text-align:left;vertical-align:top}
+article.note th{background:var(--surface2);font-weight:700;white-space:nowrap}
+article.note code{font-family:ui-monospace,Menlo,monospace;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.85em}
+article.note pre{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-sm);padding:14px;overflow-x:auto}
+article.note pre code{border:0;padding:0}
+article.note hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+article.note img{max-width:100%;border-radius:var(--r-sm)}
+a.wl{color:var(--accent-deep);border-bottom:1.5px solid color-mix(in srgb,var(--accent) 45%,transparent);padding-bottom:1px}
+a.wl:hover{color:var(--accent);border-bottom-color:var(--accent)}
+span.wl-dead{color:var(--acc2-deep);border-bottom:1.5px dotted var(--acc2);padding-bottom:1px;cursor:default}
+.footnote{margin-top:36px;border-top:1px solid var(--line);padding-top:10px;
+  font-family:var(--font-sans);font-size:12px;line-height:1.7;color:var(--muted)}
+.footnote hr{display:none}
+.footnote ol{padding-left:20px}
+.tagrow{margin-top:34px;padding-top:14px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:7px}
+.tagrow span{font-size:11.5px;color:var(--meta);background:var(--surface);border:1.5px solid var(--line);border-radius:999px;padding:4px 12px}
+footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;font-size:13px;color:var(--meta)}
+footer a{font-weight:700}
+</style></head><body><main>
+<header class="top">
+  <div class="head-row">
+    <a href="../../">← 주제·북노트 탐색</a>
+    <a href="https://wiki.youngdoctor.kr/marktl/">아카이브 홈</a>
+  </div>
+  <div class="meta-row"><span class="chip cat-b">리더십·일·경영</span><span class="author">나오미리드</span><span class="date">2026-12-02</span></div>
+  <h1 class="note-title">사막에 자두나무가 자란다 — 나오미 리드 (앵커)</h1>
+  <p class="pubnote">✦ 이 노트는 편집된 발행본이 있습니다 — <a href="https://wiki.youngdoctor.kr/marktl/%EC%82%AC%EB%A7%89%EC%97%90%EC%9E%90%EB%91%90%EB%82%98%EB%AC%B4%EA%B0%80%EC%9E%90%EB%9E%80%EB%8B%A4_%EB%82%98%EC%98%A4%EB%AF%B8%EB%A6%AC%EB%93%9C/">아카이브 발행본 읽기 →</a></p>
+</header>
+<article class="note">
+<blockquote>
+<p>인터서브 총체적 선교 시리즈 1권. 부제 「우리 삶에 이루시는 하나님의 선교」. 인터서브 국제본부가 「다음세대 세우기」(Building the Next Generation) 프로젝트의 하나로, 네팔에서 섬긴 호주 작가 <strong>나오미 리드</strong>에게 의뢰해 인터서브 파트너 10가정의 이야기를 인터뷰로 엮었다. 한국어판은 인터서브 코리아 30주년 기념으로 나왔고 정민영·이문식이 추천, <span class="wl-dead" title="위키 내부 링크">조샘</span>이 한국어판 서문을 썼다. 마지막 장은 국제총재 폴 벤더 새뮤얼의 글이다. 📷 표시 전사 기반 독서 노트.</p>
+</blockquote>
+<p>책 제목은 2장 헬렌의 가족이 북아프리카 사막 마을에 심은 자두나무에서 왔다 — 「최대한 빨리 통과하라. 머물 이유가 하나도 없는 곳」이라던 마을에 그들은 오래 머물렀고, 「그 나무가 지금까지도 살아 있다」(p.41). 폴은 맺음말에서 이 이미지를 인터서브 전체의 자기 이해로 받는다: 「그들은 힘없고 약하지만 사막에서 나무를 자라게 하시는 이가 하나님이라는 확신을 가지고 있다」(p.260).</p>
+<hr />
+<h2>요약 — 주제별 상세 정리</h2>
+<h3>1. 열 가정, 열 가지 길 — 책의 구조</h3>
+<p>책은 이야기 모음이지만 순서에 뜻이 있다. 앞의 다섯 장(추방·기다림·사업·노숙자·약함)은 「열매가 보이지 않을 때 무엇으로 버티는가」를, 뒤의 다섯 장(씨앗·불의·인내·음악·디아스포라)은 「그래도 하나님이 일하신 흔적」을 보여 준다. 11장은 작가 자신의 고백, 12장은 단체의 신학이다.</p>
+<table>
+<thead>
+<tr>
+<th>장</th>
+<th>제목</th>
+<th>인물</th>
+<th>지역</th>
+<th>사역</th>
+<th>내 차례 메모(📝)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>이야기를 찾아서</td>
+<td>브라이언·크리스틴</td>
+<td>파키스탄→요르단·오만→예멘</td>
+<td>교사훈련·아랍어 과정·이야기 전도</td>
+<td>복음은 강력하다(?)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>하나님의 때</td>
+<td>헬렌(·로버트)</td>
+<td>북아프리카 사막</td>
+<td>가정의 부부, 시편 139편 성경공부</td>
+<td>프랑스어</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2만 개의 도기 ⭕</td>
+<td>스콧(·수)</td>
+<td>북아프리카→인도</td>
+<td>도기 수출 비즈니스(BAM)</td>
+<td>BAM → 결실(?)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>지극히 작은 자</td>
+<td>마거릿</td>
+<td>키르기스스탄</td>
+<td>노숙자 급식·치료·임종의 집</td>
+<td>노숙자</td>
+</tr>
+<tr>
+<td>5</td>
+<td>약함 가운데서 ⭕</td>
+<td>누가</td>
+<td>키르기스스탄</td>
+<td>치과 진료·치과의사 양성·제자양육</td>
+<td>(판독 불확실)</td>
+</tr>
+<tr>
+<td>6</td>
+<td>씨앗</td>
+<td>일레인</td>
+<td>네팔→티벳(라사)·중국</td>
+<td>과학·수학 교사, 티벳대 영어 교수</td>
+<td>티벳(?)·대학·언어</td>
+</tr>
+<tr>
+<td>7</td>
+<td>빛이 비치되</td>
+<td>스프링</td>
+<td>아프가니스탄→중앙아시아→캄보디아·베트남→필리핀</td>
+<td>염소 프로젝트, 지역 책임자</td>
+<td>아프간(?)·정의·기도</td>
+</tr>
+<tr>
+<td>8</td>
+<td>우리를 진짜로 사랑한다니까요 ⭕</td>
+<td>아이리스(·폴)</td>
+<td>인도 오디샤 말칸기리</td>
+<td>부족민 보건·개발·성경번역</td>
+<td>—</td>
+</tr>
+<tr>
+<td>9</td>
+<td>그들의 마음을 울리는 선율 ⭕</td>
+<td>존·수</td>
+<td>파키스탄 신드</td>
+<td>힌두 부족민 음악 사역</td>
+<td>현지 문화</td>
+</tr>
+<tr>
+<td>10</td>
+<td>어디에 있든지</td>
+<td>팀·레이첼</td>
+<td>파키스탄→요르단→영국 옥스포드</td>
+<td>TEE, 영국 내 무슬림 사역</td>
+<td>비즈니스(?)·영국·무슬림→리더 됨(?)!</td>
+</tr>
+<tr>
+<td>11</td>
+<td>내게 남은 날들</td>
+<td>나오미(저자)</td>
+<td>호주</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>12</td>
+<td>끝나지 않는 인터서브 이야기</td>
+<td>폴(국제총재)</td>
+<td>—</td>
+<td>단체의 신학</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p>차례 위 여백에는 「따름(?) 언어 / 결신보다(?) → 자기가 재미있어 하는 것을 (실천)」이라는 메모가 있다 — 이야기들을 다 읽고 나서 정리한 한 줄로 보인다. 열 가정이 모두 <strong>언어</strong>를 끈질기게 배웠고, 각자 <strong>자기가 잘하고 즐기는 것</strong>(도기·음악·가르침·치과)을 통로로 삼았다는 관찰이다.</p>
+<h3>2. 핵심 인사이트: 문이 닫혀도 이야기는 끝나지 않는다 — 결과가 아닌 신실함</h3>
+<p>1장 브라이언과 크리스틴은 21년 동안 네 나라에서 세 번 추방당했다. 파키스탄에서 우르두어에 능통해지고 「앞으로 40년간은 이곳에서 살면서 사역하다가 은퇴하게 되리라고 믿었」을 때(p.26) 경찰이 와서 사흘 안에 떠나라고 했다. 오만에서도 같은 일이 반복됐다.</p>
+<blockquote>
+<p>두 나라에서 모두 추방을 당하다니. 두 번 모두 사역이 한참 성장하여 열매를 맺기 시작할 때 일어났다. (p.32)</p>
+<p>파키스탄에서 사역의 문을 열어 주신 분도 하나님이었고, 그 문을 계속 열어 두신 분도 하나님이었다. 그리고 모든 일이 순조롭게 진행되기 시작하니 모든 문들을 닫으셨다. 그 이유를 아는 사람이 아무도 없었다. (p.28)</p>
+</blockquote>
+<p>추방을 「복음의 패배 혹은 사탄의 승리」로 여겼던 그들에게 다른 추방 경험자들이 말해 준다: 「그게 끝이 아니다. 다음 계획을 위한 시작일 뿐이다」(p.29). 1장의 제사(題詞)는 요한계시록 13:10 「성도들의 <strong>인내</strong>와 <strong>믿음</strong>이 여기 있느니라」이고, 여백에 노란 형광펜으로 「열매 없이 버틸(?) 것을 명함(?)」이라고 적었다. 브라이언은 이 말씀을 이렇게 푼다: 「하지만 주님은 때때로 우리가 신실하게 계속 싸움을 해나가기만을 원하실 때도 있습니다」(p.37). 그리고 장의 마지막 문장 — 떠나야 했던 그 나라들에서 요즘 무슨 일이 일어나느냐는 물음에 대한 답에 굵게 표시했다:</p>
+<blockquote>
+<p>브라이언이 대답했다. <strong>"현지교회가 생겼습니다."</strong> (p.37)</p>
+</blockquote>
+<p>차례 맨 위 여백의 화살표 메모 「현지교회(?)가 생겼다(?)」가 바로 이 대목이다. 예멘의 택시기사에게 들려준 「세 얼굴」 이야기(용감한 얼굴이 구덩이에 내려가 죽는다)도 같은 결이다: 「가로막고 있는 <strong>돌을 치우는 것까지가 우리 역할일</strong> 수도 있잖아요」(p.36). 구원하는 것은 「우리의 유창한 말솜씨나 행위가 아닌 바로 복음」(p.37)이다.</p>
+<p>2장 헬렌은 같은 진리를 정반대 장면에서 배운다. 보건진료소에서 일하는 남편과 달리 「저는 집에서 가족만 돌보게 된」(p.43) 가정의 헬렌은, 이웃 아미나에게 시편 139편을 보여 주었고 아미나는 「하나님이 바로 이런 분이실 것이라고 생각해 왔어요. 어쩜 그동안 아무도 내게 그런 말을 안 해준 걸까요?」(p.47)라고 반응한다. 남편은 아직 믿지 않지만 「성경이란 걸 읽을 때마다 당신 얼굴에서 빛이 나는구려」(p.48)라고 말한다. 헬렌이 형광펜과 밑줄을 함께 친 문장:</p>
+<blockquote>
+<p>하지만 해답은 우리가 이 세상에서 우리 눈에 어떤 존재로 보이느냐는 중요하지 않다는 데 있어요. 우리는 그저 하나님께서 우리를 불러서 맡기신 일을 할 뿐이에요. 때로는 그 일이란 게 체크무늬 식탁보가 깔린 식탁 앞에 앉아 차를 마시거나 오래도록 기도만 하는 것일 수도 있어요. (p.52)</p>
+</blockquote>
+<p>저자는 이를 받아 「어쩌면 하나님께서 우리에게 가장 원하시는 건 우리가 주님만을 의지하고 우리 앞에 놓인 기회들(현지인과 차를 마실 기회)에 신실하게 반응하는 것일는지도 모른다」(p.56)고 쓰고, 폴은 12장에서 이것을 단체의 원칙으로 끌어올린다: 「같이 앉아서 차 마시기, 서로의 삶 나누기, 초록색 체크 무늬 식탁보 위에 성경 펼치기도 중요한 사역인 것이다」(p.264).</p>
+<h3>3. 핵심 인사이트: 「쩨쩨한 구두쇠 자본가」 — 의존성 없는 관계로서의 비즈니스</h3>
+<p>3장은 이 책에서 가장 반(反)직관적인 장이다. 농업과학을 공부한 스콧은 「의존성을 키우지 않으면서 가난한 이들과 함께 일하는 방법」(p.61)을 찾았고, 앞서 온 핀란드인이 「상처만 안고 고국으로 돌아가게 된」 것을 보며 「구제 말고는 아무런 도움이 되지 못하고 있을 자신」(p.61)을 두려워했다. 답은 네덜란드 경매인 출신의 칼뱅파 동료 얀에게서 왔다.</p>
+<blockquote>
+<p>의존성을 일으키거나 가짜 관계가 아닌 <strong>상호교환적이고 정당한 거래</strong>였다. 스콧은 그들에게 원하는 것(상품 가치가 있는 도기들)이 있고, 그들은 스콧에게 원하는 것(돈)이 있었다. (p.63, 형광펜+밑줄)</p>
+<p>얀처럼 인색하게 구는 것보다 스콧이 초반에 그랬듯 후하게 퍼주는 것이 오히려 더 관계성에 해가 된다는 사실도 배웠다. … 스콧은 현지인들이 가지고 있는 돈에 대한 가치를 이해하고, 그들과 같이 그 가치를 소중히 여기지 않으면 관계성을 잃을 수 있다는 사실도 배웠다. (p.65)</p>
+</blockquote>
+<p>현지어 「사이디」는 「남들 도와준답시고 … 여기저기 다니면서 돈이나 펑펑 쓰는 사람」이고, 그렇게 퍼주는 것은 「우리가 그들을 존중하지도 이해하지도 못한다는 메시지를 보내는 셈」(p.65)이다. 그래서 스콧의 결론: 「박애주의자 행세는 집어치우고 쩨쩨한 구두쇠 자본가가 되어야겠다」(p.65).</p>
+<p>품질 기준을 놓고 도기장이가 도기를 땅에 던져 부수자 스콧도 똑같이 했다. 「우리의 선은 분명하다, 우리의 기준은 변하지 않는다」(p.70) — 그 도기장이는 나중에 전국에서 가장 알아주는 생산자가 되었다. 스콧은 <strong>건설적 갈등</strong>을 배웠다: 「갈등은 무슨 수를 써서라도 피해야 한다고 흔히 생각하죠. 하지만 비즈니스를 통해 우리는 건설적인 갈등 상황을 경험했고, 덕분에 서로 배우고 성장할 수 있었습니다」(p.70). 사업은 연 2만 개(최고 4만 개)를 수출하는 전국 최대 도기 업체가 되었고, 현지 직원 마그디가 물려받아 소액대출까지 시작했다(p.76).</p>
+<blockquote>
+<p>비즈니스가 가난한 이들에게 다가갈 수 있는 훌륭한 도구라는 사실을 배웠습니다. 이를 통해 현지인들은 잃어버린 <strong>존엄성</strong>을 되찾고, 우리는 현지인들을 존중할 수 있다는 사실도요. 공동체의 일원이 되려면 그 공동체가 가진 가치와 그들이 돈을 다루는 방식을 존중해야 합니다. 공평한 조건으로 주고받을 때 비로소 우리가 그들의 품위와 존엄성을 지켜 줄 수 있음도 배웠어요. (p.76~77)</p>
+</blockquote>
+<p>마지막 문단 옆 여백에 📝 「→ 가치」라고 적었다. <a class="wl" href="../../b/%ED%97%AC%ED%94%84_%EC%BD%94%EB%B2%B3%ED%94%BC%EC%BB%A4%ED%8A%B8/">헬프_코벳피커트</a>의 구제·복구·개발 구분과 온정주의 비판을 현장 한 사람의 경험으로 보여 주는 장이다 — 『헬프』가 이론이라면 3장은 사례다. 사역의 열매(스킷·성경 행사)는 「사업과 무관해야 했기에 재정도 분리」(p.74)했다는 운영 원칙도 <a class="wl" href="../../t/BAM/">BAM</a> 논의에서 짚을 만하다.</p>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th>「사이디」식 퍼주기</th>
+<th>「구두쇠 자본가」식 거래</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>관계</td>
+<td>의존·가짜 관계</td>
+<td>상호교환·정당한 거래</td>
+</tr>
+<tr>
+<td>현지인이 받는 메시지</td>
+<td>「돈이 거추장스러울 만큼 많구나」, 존중받지 못함</td>
+<td>내 노동·품질이 값을 받는다, 존엄</td>
+</tr>
+<tr>
+<td>갈등</td>
+<td>피한다</td>
+<td>기준을 지키며 건설적으로 겪는다</td>
+</tr>
+<tr>
+<td>지속성</td>
+<td>선교사가 떠나면 끝</td>
+<td>현지인(마그디)이 승계·확장</td>
+</tr>
+</tbody>
+</table>
+<h3>4. 지극히 작은 자의 형제 — 노숙자 사역과 임종의 집</h3>
+<p>4장 마거릿은 키르기스스탄 대도시(인구 80만 중 노숙자 3천 명, 「누구든 노숙자가 되면 그로부터 3년 내에 죽는 것이 일반적」 p.83)에서 간호대학원생에게 산과학을 가르치며 길에서 노숙자를 치료했다. 이사야 58장의 「주린 자에게 네 양식을 나누라」(p.81)에서 시작한 급식이 25명에서 95명이 되자, 교회는 「노숙자 사역 자체에는 유감이 없으니 장소를 다른 곳으로 옮기면 어떻겠느냐」(p.87)고 했다. 마거릿의 질문은 날카롭다: 「<strong>노숙자는</strong> 왜 우리의 형제자매에서 제외되는지 이해할 수 없었다」(p.88).</p>
+<blockquote>
+<p>"너희가 여기 내 형제 중에 지극히 작은 자 하나에게 한 것이 곧 내게 한 것이니라"(40절). 예수님은 <strong>"내 형제"</strong>라는 표현을 쓰셨다. 예수님께서 우랄을 형제라고 부르신 것이다. (p.89)</p>
+</blockquote>
+<p>맨홀에서 살다 죽은 우랄을 위해 마거릿은 「친동생이 죽은 것처럼」 울었고, 「아무도 보듬어 주지 않는, 인간의 존엄성이라곤 찾을 수 없는 삭막한 죽음」(p.94)을 막으려고 임종의 집 기초를 놓았다. 그녀가 배운 것:</p>
+<blockquote>
+<p>"그들도 예수님의 형제자매라는 사실이요. 예수님께서 그들을 몇 번이고 다시 구원하신다는 걸요. … 주님의 용서가 어찌나 큰지 주님은 이들의 마음에까지 내려오신답니다." (p.98)</p>
+</blockquote>
+<h3>5. 약함 가운데서 — 한 치과의사의 18년 (의료선교의 자립 모델)</h3>
+<p>5장 누가는 이 책에서 유일하게 의료 전문직의 장기 사역 구조를 보여 주고, 「여기는 한국이 아님을 상기시키죠」(p.106)라는 말에서 보이듯 <strong>한국인</strong> 선교사다(아시아 선교운동의 열매로 12장에서 다시 언급, p.268). 인터서브는 1993년 5명으로 중앙아시아 팀을 시작해 두 해 만에 100명이 되었고, 누가는 「치과 진료와 제자양육을 병행하는 사역」(p.102)을 꿈꿨다.</p>
+<p><strong>① 위에서부터, 시골에서부터</strong>: 상의하달 문화를 읽고 1995년 보건부 장관의 허가로 시골 구강건강교육을 시작했다. 「수백 년이 지나도록 외부 세계와 아무런 교류 없이 폐쇄된 마을」(p.105)에 매주 두 번씩 6년을 다녔고, 「그렇게 2년이 흐르자 주민들이 이렇게 말했다. '이제 당신들을 믿겠소.'」(p.108) 기다림 속에서 받은 질문이 이 장의 중심이다:</p>
+<blockquote>
+<p>"네가 진실로 이 사람들에게 내 사랑을 전하기를 원한다면, 지금 네가 하고 있는 이 방식보다 더 나은 방식이 네게 있느냐?" 중요한 질문이었다. (p.108)</p>
+</blockquote>
+<p><strong>② 세 층의 병원으로 90% 자립</strong>: 의과대학 학장의 요청으로 현지인 치과의사 양성 → 매년 4명씩, 13년 동안 치과의사 30명·강의 수강생 500명(p.111).</p>
+<table>
+<thead>
+<tr>
+<th>단계</th>
+<th>병원</th>
+<th>대상</th>
+<th>역할</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>비슈케크 치과병원(훈련)</td>
+<td>가난한 환자</td>
+<td>무상 진료 + 훈련</td>
+</tr>
+<tr>
+<td>2</td>
+<td>현지 NGO 소속 병원</td>
+<td>치료비를 낼 수 있는 현지인</td>
+<td>수익</td>
+</tr>
+<tr>
+<td>3</td>
+<td>고급 병원</td>
+<td>최고급 서비스를 원하는 환자</td>
+<td>수익 → 1단계 교차보조</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>하지만 <strong>누가는</strong> 무상으로 하는 사역과 수익을 내는 사업을 동시에 운영했다. 수입을 올려 운영 경비로 써야 했기 때문이다. 놀랍게도 그런 방식으로 병원을 운영한 지 8년 만에 그들은 90퍼센트의 자립에 성공했다. (p.113)</p>
+</blockquote>
+<p><strong>③ 핵심 인사이트: 그 시간은 가장 힘든 시간이었다</strong>: 업적을 다 나열한 뒤 누가가 한 말 — 「하지만 그 시간은 개인적으로 제게 가장 힘든 시간이었어요」(p.114). 일과성 뇌허혈 발작(TIA), 40분 의식 소실, 차 사고, 2010년 두 차례 혁명으로 병원 셋을 모두 닫음. 「그 10년 동안 자기 자신과 싸우는 데 대부분을 소비했다 … 연약함, 두려움, 실패」(p.116). 그런데 「그의 약함은 사람들과의 관계성으로, 그리고 제자양육으로 이어졌다」(p.116). 그는 치과의사들에게 <strong>정의</strong>와 <strong>긍휼</strong>을 핵심 가치로 가르쳤고(p.117), 「네 양을 먹이라」(요 21)와 요한복음 10:16의 「우리 밖에 있는 양」을 읽고 신자 아닌 스태프에게 매주 월요일 성경의 지혜를 나눴다. 스태프는 「<strong>지혜</strong>를 가르쳐 주어 고맙다」(p.120)고 했다.</p>
+<blockquote>
+<p>"하나님은 양들을 먹이십니다. <strong>우리 밖에</strong> 있는 양들도요. 그 임무를 우리에게 맡기십니다. 그보다 중요한 건 제가 약한 존재라는 사실입니다." (p.120~121)</p>
+</blockquote>
+<p>저자의 관찰 — 「누가의 연락처 목록과 마거릿의 연락처 목록, 그리고 스콧의 연락처 목록은 참 다르겠구나」(p.104) — 은 <a class="wl" href="../../t/%EC%B4%9D%EC%B2%B4%EC%A0%81%EC%84%A0%EA%B5%90/">총체적선교</a>가 한 가지 모델이 아니라 서로 다른 사회층(장관·노숙자·도기장이)에 닿는 여러 통로임을 보여 준다. <a class="wl" href="../../b/%EC%95%84%ED%94%84%EB%A6%AC%EC%B9%B4%EC%9D%98%EB%B9%A8%EA%B0%84%EC%A7%80%EB%B6%95%EB%B3%91%EC%9B%90_%EC%9D%B4%EC%9E%AC%ED%98%81/">아프리카의빨간지붕병원_이재혁</a>의 한국 의료선교사 이야기와 나란히 읽을 장.</p>
+<h3>6. 기다림의 시간표 — 씨앗과 180개월의 0명</h3>
+<p>6장 일레인과 8장 아이리스는 「하나님의 시간」을 다룬다.</p>
+<p>일레인은 스물세 살부터 네팔 시골 학교에서 18년간 과학·수학을 가르쳤고, 티벳인에게 다가가려고 「2년간 학업 휴가」로 중국에 갔다 — 「당시에는 2년이 21년이 될 줄은 꿈에도 몰랐다」(p.130). 과학 교사가 라사 티벳대학교 영어 교수가 된 것 자체가 「기적」(p.133)이었고, 정치적 긴장으로 6년간 라사에 못 돌아갔고, 통런에서 7년 만에 또 떠나야 했다. 저자는 「인터서브 선교사들이 지금 하고 있는 사역들을 살펴보면 대부분 그들이 계획했던 일이 아니었다」(p.125)고 쓴다. 일레인이 배운 것은 고린도전서 3장이다:</p>
+<blockquote>
+<p>"저는 여기서 씨앗에 대해 배웠어요. 바울은 고린도서에서 누군가는 씨앗을 뿌리고 누군가는 물을 주지만, 그 씨앗을 자라게 하는 건 하나님이시라고 했잖아요. 그것도 하나님의 시간에요." (p.143)</p>
+</blockquote>
+<p>아이리스는 첸나이 부유한 가정의 딸로, 스물아홉 번의 정략 결혼 제안을 물리치고 오디샤 말칸기리에서 부족민에게 복음을 전하던 수의사 출신 인도인 선교사 R. A. C. 폴과 결혼했다(1971). 매달 보고서의 마지막 두 칸(새 신자 수·세례자 수):</p>
+<blockquote>
+<p>하지만 마지막 두 질문에 대한 답은 변함이 없었죠. <strong>무려 15년간</strong> 똑같았어요. 0명, 0명, 0명…… 단 한 달도 빼놓지 않고 말이에요. (p.183)</p>
+</blockquote>
+<p>1986년 폴이 마흔넷에 수술 중 숨졌다. 「인도에서 미망인은 별종 취급을 받죠」(p.189, 형광펜). 아이리스가 장례 후 말칸기리로 <strong>돌아오자</strong> 부족민이 말했다:</p>
+<blockquote>
+<p>"보세요. 아이리스는 우리를 진짜로 사랑한다니까요. 저렇게 돌아왔잖아요. 아이리스가 사랑한다는 하나님이 진짜임에 틀림없어요." (p.190, 형광펜+밑줄)</p>
+</blockquote>
+<p>36명이 세례를 청했고, 그중 17명이 목사가 되었으며 지역 그리스도인은 5천 명에 이른다(p.190). 8장 제목이 바로 이 말이다.</p>
+<table>
+<thead>
+<tr>
+<th>인물</th>
+<th>기다린 시간</th>
+<th>그 사이에 한 일</th>
+<th>그 뒤에 일어난 일</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>브라이언</td>
+<td>21년, 3번 추방</td>
+<td>언어, 이야기 전도</td>
+<td>떠난 나라들에 현지교회</td>
+</tr>
+<tr>
+<td>누가</td>
+<td>신뢰까지 2년, 마을에서 총 9년</td>
+<td>구강교육, 기다림</td>
+<td>치과의사 30명, 90% 자립</td>
+</tr>
+<tr>
+<td>일레인</td>
+<td>「2년이 21년」</td>
+<td>티벳어, 대학 강의</td>
+<td>「씨앗은 하나님의 시간에」</td>
+</tr>
+<tr>
+<td>아이리스</td>
+<td>15년(180개월) 0명</td>
+<td>보건·백신·우물 546개·성경번역</td>
+<td>세례 36명 → 목사 17명, 성도 5천 명</td>
+</tr>
+<tr>
+<td>팀·레이첼</td>
+<td>35년</td>
+<td>제자 삼기</td>
+<td>「와서 따르라」 다국어 과정</td>
+</tr>
+</tbody>
+</table>
+<p>8장 끝에서 저자는 독자를 향해 돌아선다: 「이제는 내 인내심을 돌아볼 차례다. 지금, 나는 무엇을 인내하고 있는가?」(p.198)</p>
+<h3>7. 불의 앞에서 우는 기도 — 질그릇과 깨어진 틈</h3>
+<p>7장 스프링은 불교·도교 집안 다섯째로 태어나 사도행전 16:31을 가족 말씀으로 삼고 하루 두 번씩 기도해(「365 곱하기 2에 다시 9를 곱하면…… 6,570번」 p.151) 가족 구원을 본 사람이다. 아프가니스탄 아홉 개 지방에서 일하고 열한 개 언어를 공부했다. 가장 어려웠던 점을 묻자 한 마디 — 「불의죠」(p.155).</p>
+<blockquote>
+<p>저는 화가 나면 그걸 하나님께 전부 표현해야 하는 사람이에요. '어떻게 이런 일이 일어나도록 내버려두시는 겁니까? …' 이러면서요. 그렇지만 하나님은 제가 실컷 그렇게 하도록 내버려두세요. (p.158)</p>
+<p>화풀이용 빵 반죽을 끝내고 나면 … 주님이 제게 찾아와 이렇게 말씀하세요. '네 마음도 그렇게 화가 나고 무너지고 슬픈데 내 마음은 어떻겠니?' (p.165)</p>
+</blockquote>
+<p>그녀는 어디서나 「거룩한 장소」를 찾아 성경과 기도 매트를 두고(p.167), 「주님은 질그릇에 담긴 보물 같아요」(p.166, 고후 4:7)라고 말한다. 동료가 살해당한 일 앞에서: 「우리에게 깨어진 부분이 없다면 주님의 빛이 우리를 통과할 수 없다는 걸요」(p.171) — 장 제목 「빛이 비치되」의 뜻이다. 지켜보던 파슈툰족 사령관 아메드는 「그리스도인들이 이전과 다르게 보인다」(p.161)고 했고, 폴은 이를 「권력자의 삶에 영향을 준 스프링의 사역」(p.264)으로 꼽는다. 염소 한 마리로 가정을 일으키는 「염소 프로젝트」(p.155)도 그녀의 것이다.</p>
+<h3>8. 핵심 인사이트: 마음의 언어를 찾아라 — 음악으로 하는 상황화</h3>
+<p>9장 존은 파키스탄에서 55년 섬긴 선교사 부모 밑에서 펀자브에 태어났고, 신드의 힌두 부족민에게 다가갈 통로로 <strong>음악</strong>을 택했다.</p>
+<blockquote>
+<p>"하지만 정말로 현지인의 마음을 열고 싶다면 그들의 방식으로 접근해야 합니다. <strong>파키스탄</strong>에선 그게 <strong>음악</strong>입니다. 음악이 그들의 마음을 여는 언어거든요." (p.208)</p>
+</blockquote>
+<p>신드 힌두교도가 받아들인 바크티 운동은 「스승이나 지도자들은 대부분 가수였다. 그들은 음악으로 교리를 가르쳤다」(p.210). 장례식에는 바잔이 밤새 연주되고, 장례는 보름 동안 4개 조가 4교대로 이어진다. 존과 현지 동역자 샘슨은 「사실 장례식부터 시작했습니다」(p.209) — 조마다 맞는 곡을 만들었다. 저자가 짚은 상황화 원칙:</p>
+<blockquote>
+<p>외국인에게 예배하는 법을 배워 외국식으로 예배하는 현지인들이 오히려 자국민에게 영향을 끼치지 못하는 것이 사실이다. (p.210)</p>
+</blockquote>
+<p>노래 200곡·댄스 음악 40곡을 여덟 개 부족어로 썼고, 한 해 출장이 결혼식 40·작명식 15·장례식 25·추도식 48·예배 35회, 세례 300명 이상, 정기 예배자 2천 명 이상(p.219), 공연 18,500회 이상(p.221). 힌두 지도자의 반발에는 재난 마을 구호로 응답했다(p.222). 존의 결론 — 「세상 어디를 가든 그곳 사람들에게 통하는 무언가가 반드시 있습니다. 우리는 그게 뭔지를 찾아야 합니다」(p.226). 차례 옆 📝 「현지 문화」가 이 장의 요약이다. <a class="wl" href="../../t/%EC%83%81%ED%99%A9%ED%99%94/">상황화</a>의 가장 구체적인 사례.</p>
+<h3>9. 흩어진 열방이 다가올 때 — 디아스포라 무슬림 사역과 새 신자의 삶</h3>
+<p>10장 팀과 레이첼은 갭이어로 파키스탄에 다녀온 뒤 선교사가 되어 15년(파키스탄)·2년(요르단)을 보내고 영국 옥스포드로 돌아왔다. 별표(☆)를 치고 형광펜을 그은 문장:</p>
+<blockquote>
+<p>선교에 대한 마음이 생겼다면 일찍부터 개발하고 발전시킬 필요가 있어요. (p.231)</p>
+</blockquote>
+<p>영국의 무슬림이 300만 명에 육박하고 옥스포드 브룩스 대학 재학생 국적이 128개인 상황에서 「하나님께서 전에 없이 열방을 한데 섞고 계심」(p.239)을 보고, 팀은 「교회 내 평신도들을 훈련시켜 무슬림 이웃에게 복음을 전할 수 있도록 준비」(p.240)시키기로 했다. 그 결과가 <strong>친구 먼저</strong>(Friendship First), 개종자를 돌보는 교회를 위한 <strong>가족 맞이</strong>(Joining the Family, p.244), 다리어·파슈툰어로도 제공되는 제자훈련 <strong>와서 따르라</strong>, 그리고 마하바 네트워크다(p.251).</p>
+<p>새 신자 문제에 대한 통찰은 형광펜이 가장 촘촘하다:</p>
+<blockquote>
+<p>새 신자들이 당면하는 두 번째 문제는 그리스도인이 된 이후의 삶을 어떻게 살 것인가, … 예수 안에서의 자유라는 혼란스러운 개념 때문에 기존의 틀이 무너진 기분이 들었다. (p.247)</p>
+<p>표면적으로는 무슬림으로 사는 것보다 예수님을 따르는 삶이 쉬워 보인다고 팀은 설명했다. 지켜야 할 규율이 훨씬 적기 때문이다. … 그러나 실제로는 예수님께 헌신한 삶이 모든 면에서 무슬림의 삶보다 훨씬 더 깊이 구도자적으로 사는 삶이다. (p.248)</p>
+</blockquote>
+<p>개종 사실 공개에 관해서는 「가족들에게 개종 사실을 알리기에 앞서 시간을 가지라 … 변화된 삶이 가장 큰 증인」(p.247)이라고 조언한다. 2장 아미나가 「현지인인 동시에 그리스도인일 수는 없었기 때문에」(p.49) 공개 대신 조용히 믿음을 키운 것과 짝을 이룬다. 교회가 할 일은 「그들에게 새로운 가족이 되어 주는 것」(p.248). 차례 옆 메모 「무슬림 → 리더 됨(?)!」은 이 개종자들이 다시 리더가 된 데 대한 감탄으로 보인다. <a class="wl" href="../../t/%EC%9D%B4%EC%A3%BC%EB%AF%BC%EC%84%A0%EA%B5%90/">이주민선교</a>·<a class="wl" href="../../t/%EB%94%94%EC%95%84%EC%8A%A4%ED%8F%AC%EB%9D%BC%EC%84%A0%EA%B5%90/">디아스포라선교</a>에 바로 연결되는 장.</p>
+<h3>10. 인터서브에는 전략이 있는가 — 「예배하고 기다리는 것」 (폴의 이야기)</h3>
+<p>12장에서 국제총재 폴 벤더 새뮤얼은 열 가정의 이야기를 단체의 신학으로 묶는다. 160년 넘은 인터서브의 뿌리는 「인도 아대륙에서 규방에 갇혀 생활하는 여성들의 영육간의 필요」(p.259)를 본 초창기 여성 선교사들이다. 서문(p.8)에서 그는 초창기 다섯 해 기록을 읽으며 「교회, 제자훈련, 총체적 선교, 공동체를 섬기는 사역이 인터서브의 탄생과 함께 시작되었음」을 확인했다고 썼다(형광펜).</p>
+<blockquote>
+<p>인터서브에는 전략이 있는가? 물론이다. 예배하고 기다리는 것, 기도하고 중보하는 것, 주의 말씀에 귀 기울이고 순종하는 것이다. (p.260)</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>폴이 붙든 것</th>
+<th>근거 문장</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>의존</td>
+<td>「하나님께 의지하는 삶을 '다음세대 세우기' 프로젝트의 핵심으로 잡은 이유다」(p.262)</td>
+</tr>
+<tr>
+<td>공동체 속의 제자도</td>
+<td>「제자 삼기는 개인의 노력으로 되지 않는다. 하나님은 개인인 나를 다루시며 공동체라는 맥락 속에서 그 일을 하신다」(p.263)</td>
+</tr>
+<tr>
+<td>총체성</td>
+<td>「인터서브는 사회의 모든 영역에서 변화가 일어나도록 힘쓴다. 제자도란 그런 것이다」(p.264)</td>
+</tr>
+<tr>
+<td>왕과 나라를 함께</td>
+<td>두 축소주의(사회변혁만 말하며 「정작 그 나라를 다스리는 왕은 소개하지 않은 채」, 그 반대) 비판 — 「하나님나라와 왕이신 하나님을 분리하지 않고 꼭 붙들고자」(p.264~265)</td>
+</tr>
+<tr>
+<td>교회 안으로</td>
+<td>「인터서브는 교회의 전문가 영역으로서 교회로부터 분리되는 것이 아니라 오히려 교회 안으로 들어가 섬겨야 한다」(p.266)</td>
+</tr>
+<tr>
+<td>비서구 선교운동</td>
+<td>1954년 최초의 비서양인(인도인) 선교사, 「누가와 스프링은 아시아에서 일어난 선교운동의 열매」(p.268)</td>
+</tr>
+</tbody>
+</table>
+<p>핵심 목표는 「전 세계의 교회와 선교 현장에 세워진 현지교회가 하나님의 선교에 완전히 동참하도록 돕는 것」(p.266~267)이다. 뒤표지 안쪽의 단체 소개 첫 줄 「아시아와 아랍 세계의 민족들을 위해 부름 받은 그리스도의 지체로서」에도 밑줄을 그었다.</p>
+<p>11장에서 저자는 자신을 대조군으로 세운다 — 누가처럼, 일레인처럼, 마거릿처럼, 스콧처럼, 존처럼 할 수 없다(p.256). 그러나 「주님은 노숙자들과 미전도 종족과 … 그리고 우리 동네 이웃들 가운데서 일하고 계신다」(p.256). 그리고 정리한 공통분모(형광펜):</p>
+<blockquote>
+<p>끊임없이 언어를 공부하고, 계속 기도하고, 공동체의 일원이 되어 현지 상황을 민감하게 살피며, 현지인과 함께 일하는 이들이었다. (p.255)</p>
+</blockquote>
+<p>차례 위의 📝 「따름 언어」와 정확히 겹친다.</p>
+<hr />
+<h2>목회적·실천적 적용</h2>
+<ul>
+<li><strong>선교 후보자 교재로서의 쓰임</strong>: 후보자 오리엔테이션에서는 장마다 「열매가 안 보일 때 무엇으로 버텼는가」 한 질문으로 읽히면 좋다.</li>
+<li><strong>의료선교 구조 설계</strong>: 5장의 3층 병원 교차보조(무상↔수익)와 「8년 만에 90% 자립」은 단기 의료선교와 대조되는 장기 모델이다. 현지 의사 양성을 처음부터 목표로 둔 점, 장관 허가→시골→도시의 순서, 비신자 스태프에게 「정의·긍휼」 가치부터 가르친 점은 <a class="wl" href="../../t/%EC%9D%98%EB%A3%8C%EC%84%A0%EA%B5%90/">의료선교</a> 강의 사례로 쓸 수 있다.</li>
+<li><strong>구제와 존엄</strong>: 3장의 「사이디」 개념과 「쩨쩨한 구두쇠 자본가」는 <a class="wl" href="../../b/%ED%97%AC%ED%94%84_%EC%BD%94%EB%B2%B3%ED%94%BC%EC%BB%A4%ED%8A%B8/">헬프_코벳피커트</a>와 짝지어 단기선교팀 사전교육에 쓸 만하다 — 후하게 퍼주는 것이 관계를 해친다는 것.</li>
+<li><strong>국내 이주민 사역</strong>: 10장의 「친구 먼저」「가족 맞이」「와서 따르라」는 한국 교회 이주민 사역 커리큘럼의 본보기가 된다. 특히 개종자의 「그리스도인이 된 이후의 삶」과 「새로운 가족이 되어 주는 교회」 문제는 국내 무슬림 배경 신자 돌봄에 그대로 적용된다.</li>
+<li><strong>설교·묵상</strong>: 계 13:10(인내와 믿음), 마 25:40(내 형제 중 지극히 작은 자), 요 10:16(우리 밖의 양), 고전 3:6(자라게 하시는 하나님), 고후 4:7(질그릇) — 각 장이 한 본문의 현장 주해다.</li>
+</ul>
+<h2>개인 적용 · 미해결 질문</h2>
+<ul>
+<li><strong>적용</strong>: 「지금, 나는 무엇을 인내하고 있는가?」(p.198) — 열매 수(0명, 0명…)로 사역을 재는 습관을 점검한다. 헬렌의 식탁처럼, 체크무늬 식탁보 위에서 차를 마시는 시간도 사역으로 인정하는 눈.</li>
+<li><strong>적용</strong>: 차례 위 메모처럼 「자기가 재미있어 하는 것」을 통로로 — 내가 가진 전문성(의료)과 즐거움이 사역의 언어가 될 수 있는가.</li>
+<li><strong>미해결 질문</strong>: 3장의 「상호교환적 거래」는 관계를 건강하게 하지만, 복음 증거와 사업의 경계(재정 분리, p.74)는 실제로 어떻게 운영되었나? 비즈니스가 커질수록 선교사의 정체성은 어디에 남는가.</li>
+<li><strong>미해결 질문</strong>: 5장의 수익-무상 교차보조 모델은 혁명 등 정치 위기(병원 셋 모두 폐쇄)에 어떻게 견디는가. 현지 NGO 소속으로 넘긴 뒤의 거버넌스(소유·승계)는?</li>
+<li><strong>미해결 질문</strong>: 2장·10장의 「비밀 신자」 문제 — 공개를 늦추라는 조언과 공동체 속 제자도(p.263)는 어떻게 함께 갈 수 있는가.</li>
+<li><strong>미해결 질문</strong>: 폴이 말한 「두 가지 축소주의」(p.264)의 구체적 대상은 무엇이었나(원문 앞뒤 확인 필요). 한국 선교의 어느 경향과 겹치는가.</li>
+</ul>
+</article>
+<div class="tagrow"><span>#domain/선교</span><span>#discipline/선교학</span><span>#discipline/총체적선교</span><span>#org/인터서브</span><span>#선교사이야기</span><span>#무슬림선교</span><span>#BAM</span><span>#의료선교</span><span>#인내</span><span>#상황화</span></div>
+<footer>
+  <span>Obsidian LLM 위키 노트 원문 (자동 변환)</span>
+  <a href="../../">주제·북노트 탐색 →</a>
+</footer>
+</main></body></html>
