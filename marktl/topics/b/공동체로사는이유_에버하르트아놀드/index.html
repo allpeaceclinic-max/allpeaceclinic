@@ -1,0 +1,406 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>공동체로 사는 이유 — 에버하르트 아놀드 (비아토르) — 주제·북노트 위키</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:wght@400;600;700&family=Gowun+Batang:wght@400;700&display=swap');
+:root{
+  --bg:#f7f6f1; --surface:#fdfdfa; --surface2:#e9eadf;
+  --ink:#232520; --muted:#62625a; --meta:#a0a093;
+  --line:color-mix(in srgb,#232520 14%,transparent);
+  --line-soft:color-mix(in srgb,#232520 8%,transparent);
+  --accent:#5f7049; --accent-deep:#3d4a2e; --accent-tint:#e2e6d5; --accent-ink:#fdfdfa;
+  --acc2:#c67139; --acc2-deep:#8f4e22; --acc2-tint:#f3ded0;
+  --font-display:"Caprasimo",system-ui,sans-serif;
+  --font-serif:"Gowun Batang","AppleMyungjo",Batang,Georgia,serif;
+  --font-sans:"Figtree",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",sans-serif;
+  --r-sm:8px; --r-md:16px; --r-lg:28px;
+  --shadow:0 1px 2px color-mix(in srgb,#2b2c27 12%,transparent);
+  --shadow-md:0 3px 10px color-mix(in srgb,#2b2c27 14%,transparent);
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#232420; --surface:#2a2c26; --surface2:#30322b;
+  --ink:#f0f0e8; --muted:color-mix(in srgb,#f0f0e8 75%,transparent);
+  --meta:color-mix(in srgb,#f0f0e8 48%,transparent);
+  --line:color-mix(in srgb,#f0f0e8 14%,transparent);
+  --line-soft:color-mix(in srgb,#f0f0e8 8%,transparent);
+  --accent:#a7b98a; --accent-deep:#a7b98a;
+  --accent-tint:color-mix(in srgb,#5f7049 26%,transparent); --accent-ink:#232420;
+  --acc2:#e0a375; --acc2-deep:#e0a375; --acc2-tint:color-mix(in srgb,#c67139 22%,transparent);
+  --shadow:none; --shadow-md:none;
+}}
+:root[data-theme="dark"]{
+  --bg:#232420; --surface:#2a2c26; --surface2:#30322b;
+  --ink:#f0f0e8; --muted:color-mix(in srgb,#f0f0e8 75%,transparent);
+  --meta:color-mix(in srgb,#f0f0e8 48%,transparent);
+  --line:color-mix(in srgb,#f0f0e8 14%,transparent);
+  --line-soft:color-mix(in srgb,#f0f0e8 8%,transparent);
+  --accent:#a7b98a; --accent-deep:#a7b98a;
+  --accent-tint:color-mix(in srgb,#5f7049 26%,transparent); --accent-ink:#232420;
+  --acc2:#e0a375; --acc2-deep:#e0a375; --acc2-tint:color-mix(in srgb,#c67139 22%,transparent);
+  --shadow:none; --shadow-md:none;
+}
+:root[data-theme="light"]{
+  --bg:#f7f6f1; --surface:#fdfdfa; --surface2:#e9eadf;
+  --ink:#232520; --muted:#62625a; --meta:#a0a093;
+  --line:color-mix(in srgb,#232520 14%,transparent);
+  --line-soft:color-mix(in srgb,#232520 8%,transparent);
+  --accent:#5f7049; --accent-deep:#3d4a2e; --accent-tint:#e2e6d5; --accent-ink:#fdfdfa;
+  --acc2-deep:#8f4e22; --acc2-tint:#f3ded0;
+  --shadow:0 1px 2px color-mix(in srgb,#2b2c27 12%,transparent);
+  --shadow-md:0 3px 10px color-mix(in srgb,#2b2c27 14%,transparent);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-sans);
+  line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--accent-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+::selection{background:var(--accent-tint)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--accent-deep);text-transform:uppercase}
+.chip{font-size:11px;font-weight:700;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.chip.cat-t{color:var(--acc2-deep);background:var(--acc2-tint)}
+.chip.cat-b{color:var(--accent-deep);background:var(--accent-tint)}
+
+main{max-width:720px;margin:0 auto;padding:34px 22px 80px}
+header.top{margin-bottom:10px}
+.head-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;
+  margin-bottom:22px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.head-row a{font-size:13px;font-weight:700;white-space:nowrap}
+.meta-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.meta-row .date,.meta-row .author{font-size:12.5px;color:var(--meta);font-variant-numeric:tabular-nums}
+h1.note-title{font-family:var(--font-serif);
+  font-size:clamp(26px,4.4vw,34px);line-height:1.4;margin:14px 0 6px;text-wrap:balance;font-weight:700}
+.pubnote{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0 0;padding:13px 18px;
+  border-radius:var(--r-md);background:var(--surface2);font-size:12.5px;color:var(--muted)}
+.pubnote a{margin-left:auto;font-weight:700;white-space:nowrap}
+article.note{font-family:var(--font-serif);font-size:15px;line-height:1.95}
+article.note h1{display:none}
+article.note h2{font-family:var(--font-serif);font-size:20px;line-height:1.5;margin:34px 0 12px}
+article.note h3{font-family:var(--font-serif);font-size:16.5px;margin:26px 0 8px}
+article.note p{margin:0 0 16px;text-wrap:pretty}
+article.note ul,article.note ol{padding-left:24px;margin:0 0 16px}
+article.note li{margin:4px 0}
+article.note blockquote{margin:0 0 16px;padding:14px 20px;border-left:4px solid var(--acc2);
+  border-radius:0 var(--r-md) var(--r-md) 0;background:var(--acc2-tint);
+  font-size:14.5px;line-height:1.85;color:var(--acc2-deep)}
+article.note blockquote p{margin:0 0 8px} article.note blockquote p:last-child{margin:0}
+article.note table{border-collapse:collapse;margin:18px 0;display:block;overflow-x:auto;max-width:100%;
+  font-family:var(--font-sans);font-size:13.5px;line-height:1.6}
+article.note th,article.note td{border:1px solid var(--line);padding:7px 12px;text-align:left;vertical-align:top}
+article.note th{background:var(--surface2);font-weight:700;white-space:nowrap}
+article.note code{font-family:ui-monospace,Menlo,monospace;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.85em}
+article.note pre{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-sm);padding:14px;overflow-x:auto}
+article.note pre code{border:0;padding:0}
+article.note hr{border:0;border-top:1px solid var(--line);margin:30px 0}
+article.note img{max-width:100%;border-radius:var(--r-sm)}
+a.wl{color:var(--accent-deep);border-bottom:1.5px solid color-mix(in srgb,var(--accent) 45%,transparent);padding-bottom:1px}
+a.wl:hover{color:var(--accent);border-bottom-color:var(--accent)}
+span.wl-dead{color:var(--acc2-deep);border-bottom:1.5px dotted var(--acc2);padding-bottom:1px;cursor:default}
+.footnote{margin-top:36px;border-top:1px solid var(--line);padding-top:10px;
+  font-family:var(--font-sans);font-size:12px;line-height:1.7;color:var(--muted)}
+.footnote hr{display:none}
+.footnote ol{padding-left:20px}
+.tagrow{margin-top:34px;padding-top:14px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:7px}
+.tagrow span{font-size:11.5px;color:var(--meta);background:var(--surface);border:1.5px solid var(--line);border-radius:999px;padding:4px 12px}
+footer{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;font-size:13px;color:var(--meta)}
+footer a{font-weight:700}
+</style></head><body><main>
+<header class="top">
+  <div class="head-row">
+    <a href="../../">← 주제·북노트 탐색</a>
+    <a href="https://wiki.youngdoctor.kr/marktl/">아카이브 홈</a>
+  </div>
+  <div class="meta-row"><span class="chip cat-b">영성·제자도</span><span class="date">2026-12-20</span></div>
+  <h1 class="note-title">공동체로 사는 이유 — 에버하르트 아놀드 (비아토르)</h1>
+  <p class="pubnote">✦ 이 노트는 편집된 발행본이 있습니다 — <a href="https://wiki.youngdoctor.kr/marktl/%EA%B3%B5%EB%8F%99%EC%B2%B4%EB%A1%9C%EC%82%AC%EB%8A%94%EC%9D%B4%EC%9C%A0_%EC%97%90%EB%B2%84%ED%95%98%EB%A5%B4%ED%8A%B8%EC%95%84%EB%86%80%EB%93%9C/">아카이브 발행본 읽기 →</a></p>
+</header>
+<article class="note">
+<blockquote>
+<p>에버하르트 아놀드 지음, 토머스 머튼 해설, 김순현 옮김. 1920년 독일의 시골 마을에서 재산을 함께 쓰는 공동체를 시작한 신학자가, 왜 그렇게 사느냐는 물음에 답한 짧은 글이다. 뒤에는 트라피스트 수도사 머튼이 이 글을 놓고 한 강연이 붙어 있다. <strong>공동체를 만드는 법이 아니라 공동체로 살 수밖에 없는 까닭</strong>을 말하는 책이다. 📷 밑줄 표시를 바탕으로 한 독서 노트. 쪽수가 붙은 문장은 책의 문장이 아니라 그 대목의 요지다. 「추정」이라고 적은 쪽수는 사진에서 번호가 가려 앞뒤 글로 짐작한 것이다.</p>
+</blockquote>
+<hr />
+<h2>책의 뼈대 — 한 편의 글, 세 겹의 목소리</h2>
+<table>
+<thead>
+<tr>
+<th>부분</th>
+<th>촬영한 쪽</th>
+<th>목소리</th>
+<th>하는 일</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>머리글</td>
+<td>13~18</td>
+<td>글쓴이 이름은 촬영본에 없음</td>
+<td>아놀드와 머튼을 한 줄로 잇는다</td>
+</tr>
+<tr>
+<td>에버하르트 아놀드의 생애</td>
+<td>34~52</td>
+<td>전기</td>
+<td>글 뒤에 있는 삶을 보여 준다</td>
+</tr>
+<tr>
+<td>공동체로 사는 이유</td>
+<td>55~89</td>
+<td>아놀드</td>
+<td>까닭을 아홉 절에 걸쳐 쌓는다</td>
+</tr>
+<tr>
+<td>두 편의 해설</td>
+<td>93~128</td>
+<td>머튼</td>
+<td>1920년대의 글을 자기 시대의 수도원과 세상에 다시 묻는다</td>
+</tr>
+<tr>
+<td>후기</td>
+<td>169~170</td>
+<td>글쓴이 이름은 촬영본에 없음</td>
+<td>오늘의 브루더호프와 한국의 공동체들</td>
+</tr>
+</tbody>
+</table>
+<p>아놀드의 글에는 후렴이 있다.</p>
+<blockquote>
+<p>"우리는 공동체로 살지 않으면 안 된다." (p.55)</p>
+</blockquote>
+<p>그는 이 말을 되풀이하면서 매번 다른 까닭을 댄다. 밑줄을 따라 그 까닭을 모으면 책의 논증이 한눈에 들어온다.</p>
+<table>
+<thead>
+<tr>
+<th>공동체로 살 수밖에 없는 까닭</th>
+<th>쪽</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>하나님이 지으신 생명은 본래 함께 있도록 되어 있다</td>
+<td>55</td>
+</tr>
+<tr>
+<td>그렇게 살아 보아야 사람의 무력함과 하나님의 능력을 함께 안다</td>
+<td>58~59</td>
+</tr>
+<tr>
+<td>이 시대의 막연한 갈망에 하나님이 또렷한 믿음의 답을 원하신다</td>
+<td>64</td>
+</tr>
+<tr>
+<td>기쁨과 사랑의 성령이 함께 살고 싶은 마음을 일으키신다</td>
+<td>71</td>
+</tr>
+<tr>
+<td>하나 되게 하고 창조하시는 성령이 우리를 움직이신다</td>
+<td>77</td>
+</tr>
+<tr>
+<td>생명이 죽음과 싸우고 있다</td>
+<td>80(추정)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>핵심 인사이트: 까닭 가운데 「공동체가 유익해서」는 없다.</strong> 외로움이 줄고 사역이 효율적이 된다는 말은 표시한 어디에도 나오지 않는다. 주어는 거의 언제나 하나님이거나 성령이다. 공동체는 우리가 고른 방법이 아니라 우리를 붙든 사실이라는 것이 이 글의 출발이자 끝이다.</p>
+<hr />
+<h2>요약 — 주제별 상세 정리</h2>
+<h3>1. 출발점: 공동체는 선택이 아니라 사실이다</h3>
+<p>아놀드는 첫 절에서 설득하지 않고 선언한다. 함께 살고 일하는 것은 피할 길이 없는 일이며, 우리의 의도나 노력이 이 길을 정하지 않았다(p.55). 확신은 스스로 짜낸 것이 아니라 모든 필연의 근원이신 하나님에게서 건네받은 것이다.</p>
+<p>그렇다고 이 길이 순탄하다는 뜻은 아니다. 하나님이 여신 공동체의 길은 생업과 생존 경쟁, 저마다 다른 성격이 부딪치는 현실 한복판을 지난다. 그래서 위험하고 괴롭다. 그는 바로 그 길을 가장 깊은 기쁨이라고도 부른다(p.56).</p>
+<ul>
+<li>고난과 기쁨이 번갈아 온다는 말이 아니라 <strong>같은 길의 두 얼굴</strong>이라는 말이다.</li>
+<li>머리글도 같은 점을 짚는다. 충만한 삶은 공동체 안에서만, 그것도 자기를 내놓는 값을 치르고야 얻는데 오늘의 그리스도인은 이 말을 잘 알아듣지 못한다(p.14).</li>
+</ul>
+<p>주제 글 「<a class="wl" href="../../t/%EA%B3%B5%EB%8F%99%EC%B2%B4/">공동체</a>」는 관계적 존재로 지음받은 사람에게서 출발한다. 아놀드는 한 걸음 더 나간다. 사람만이 아니라 <strong>창조된 생명 전체</strong>가 공동체로 있다는 것이다(p.55, 73).</p>
+<h3>2. 토대: 믿음은 생각이 아니라 붙들리는 일이다</h3>
+<p>그러면 무엇이 공동체를 떠받치는가. 아놀드의 답은 사랑보다 먼저 믿음이다. 그는 믿음에서 이론과 교리와 말의 짜임을 걷어 내고, 하나님께 붙들리는 일이자 길을 걷게 하는 힘으로 다시 정의한다. 신뢰가 깨진 자리에서 또다시 신뢰할 수 있게 하는 것이 믿음이다(p.57).</p>
+<p>이 정의가 공동체와 만나는 자리가 중요하다. 함께 살다 보면 신뢰는 반드시 깨진다. 그래서 그는 사람에 대해 두 가지를 한꺼번에 말한다.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>아놀드가 거절하는 것</th>
+<th>아놀드가 붙드는 것 (p.57~58)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>비관</td>
+<td>악함과 변덕이 사람의 본바탕이라는 체념</td>
+<td>사람을 끝까지 믿게 하는 믿음</td>
+</tr>
+<tr>
+<td>낙관</td>
+<td>사람의 본성만으로 공동체를 세울 수 있다는 기대</td>
+<td>하나님 없이는 안 된다는 인정</td>
+</tr>
+</tbody>
+</table>
+<p>머튼은 이 대목이 지나치고 비관적으로 들린다고 솔직히 말한다. 그러면서도 하나님이 정말로 필요하다는 점을 일깨우니 쓸모 있는 과장이라고 편든다(p.112(추정)). 탐욕과 성격의 결함이 실제로 있다고 해도, 마지막 판단은 그런 조건이 아니라 믿음이 내린다(p.113).</p>
+<h3>3. 핵심 인사이트: 우리의 사랑이 아니라 하나님의 사랑 위에</h3>
+<p>머튼의 첫 강연 제목이 「하나님의 사랑 위에 공동체 건설하기」다(p.93). 표시가 가장 빽빽한 곳도 이 주제다(p.114(추정)~115). 우리에게는 그만한 사랑이 없으므로 우리 사랑을 바탕으로 삼을 수 없다. 여느 길이었다면 같이 살기로 하지 않았을 사람들이 한집에 산다. 그는 이것을 실패의 조짐이 아니라 <strong>믿음과 하나님의 사랑이 시험받는 자리</strong>로 읽는다.</p>
+<p>여기서 갈등을 다루는 물음이 바뀐다.</p>
+<p><code>보통의 물음   누가 옳은가        → 이긴 사람과 진 사람이 남는다
+머튼의 물음   우리는 믿고 있는가  → 옳으신 분은 하나님뿐, 모두가 다시 배우는 자리에 선다</code></p>
+<p>머리글이 따로 옮겨 놓을 만큼(p.18) 이 물음은 책의 한가운데 있다. 하나님의 뜻을 정확히 안다고 할 사람은 없으니, 함께 정한 일이 틀릴 수도 있다. 머튼은 그것을 그리 큰일로 보지 않는다(p.115).</p>
+<p><span class="wl-dead" title="위키 내부 링크">본회퍼</span>가 공동체를 이루어야 할 이상이 아니라 그리스도 안에서 이미 주어진 현실로 본 것과 나란히 놓인다. 두 사람 모두 <strong>이상적인 공동체라는 꿈</strong>이 실제 공동체를 망친다고 본다.</p>
+<h3>4. 감상을 걷어 내기: 규칙도 친밀함도 공동체를 보장하지 않는다</h3>
+<p>머튼은 양쪽을 다 의심한다. 한쪽은 <strong>기계처럼 돌아가는 제도</strong>다. 규정과 시간표가 완벽하면 사람을 깊이 사랑하지 않고도 사랑하는 시늉을 할 수 있다. 그는 십 년쯤 전에 사람들이 그 마비를 문득 알아차렸다고 회고한다(p.99). 다른 한쪽은 <strong>저절로 생기는 공동체에 대한 낙관</strong>이다. 여기에는 우리 안에서 벌어지는 삶과 죽음의 싸움을 보지 않으려는 마음이 깔려 있다(p.100). 공동체와 자기실현이 함께 유행하는 들뜬 분위기도 그는 반쯤만 반긴다(p.97).</p>
+<table>
+<thead>
+<tr>
+<th>기대는 것</th>
+<th>겉모습</th>
+<th>빠져 있는 것</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>제도</td>
+<td>빈틈없는 일과</td>
+<td>인격적인 사랑</td>
+</tr>
+<tr>
+<td>감정</td>
+<td>사이좋은 분위기</td>
+<td>자기 안의 싸움을 보는 눈</td>
+</tr>
+<tr>
+<td>믿음</td>
+<td>서툴고 부딪히는 일상</td>
+<td>— (하나님이 세우시는 자리)</td>
+</tr>
+</tbody>
+</table>
+<p>사람은 공동체를 바라면서도 거스른다. 사회적 존재이면서 약하고 자기중심적이고(p.108(추정)), 믿으면서 믿지 못한다. 머튼은 이 두 얼굴을 반드시 셈에 넣으라고 한다(p.109).</p>
+<p>주제 글 「<a class="wl" href="../../t/%EC%88%98%EB%8F%84%EC%9B%90%EC%9A%B4%EB%8F%99/">수도원 운동</a>」에서 <span class="wl-dead" title="위키 내부 링크">조샘</span> 선교사는 규칙이 공동체의 폭력성을 막고 개인에게 숨 쉴 틈을 준다고 했다. 수도사인 머튼은 그 규칙이 사랑의 <strong>대용품</strong>이 되는 순간을 경고한다. 둘을 함께 읽어야 규칙의 자리가 잡힌다. 규칙은 사랑을 지키는 울타리이지 사랑의 증거가 아니다.</p>
+<h3>5. 성령이 이어 온 계보: 우리가 처음이 아니다</h3>
+<p>아놀드는 자기 공동체를 새로운 실험으로 내세우지 않는다. 성령에 사로잡힌 공동생활이 시대마다 되살아났다고 하고 그 이름을 길게 꼽는다(p.64~65).</p>
+<p><code>1세기 초기 그리스도교
+ → 2세기 몬타누스주의를 둘러싼 위기
+ → 초기 수도원 운동
+ → 브레시아의 아르날도 · 왈도파 · 아씨시의 프란체스코와 탁발 공동체
+ → 보헤미아·모라비아 형제단 · 공동생활 형제단 · 베긴회와 베가르드회
+ → 15~16세기 아나뱁티스트와 그들의 브루더호프
+ → 퀘이커 · 17~18세기 라바디파 · 친첸도르프 형제단</code></p>
+<p>눈여겨볼 점이 셋 있다.</p>
+<ul>
+<li><strong>제도 교회가 밀어냈던 이름이 여럿 들어 있다.</strong> 이 계보는 정통의 족보가 아니라 공동생활의 족보다. 그래서 몬타누스주의처럼 신학적으로 따져 볼 이름도 섞여 있다.</li>
+<li><strong>이어지는 것은 조직이 아니라 성령이다.</strong> 낱낱의 공동체는 사라져도 공동체를 낳는 교회는 남는다(p.70(추정)). 초기 교회조차 인류의 길에 잠깐 비친 빛이었다고 그는 인정한다(p.69).</li>
+<li><strong>책으로 배운 계보가 살아 있는 사람들로 이어졌다.</strong> 공동체 모임은 퀘이커와 아나뱁티스트와 후터라이트의 역사를 함께 공부했다. 순교자들의 이야기가 믿음을 지켜 주었고, 후터라이트가 미국에 아직 살아 있다는 소식을 듣자 곧바로 연락했다(p.42~50 사이).</li>
+</ul>
+<h3>6. 성령의 힘: 섬세해서 꺾이지 않는다</h3>
+<p>아놀드는 성령을 바람에 견주고, 예민하고 결이 곱다고 쓴다. 독자는 그 낱말들만 골라 밑줄을 그었다(p.68, 73). 이어지는 논리가 역설이다. 성령은 그렇게 섬세하고 유연하기 때문에 막히지도 폭력에 눌리지도 않는다(p.69).</p>
+<p><strong>핵심 인사이트: 굳은 것이 오래가는 것이 아니다.</strong> 조직을 지키려고 딱딱하게 만드는 순간, 공동체는 이미 죽어 가고 있는지도 모른다. 아놀드는 살아 있는 공동체를 몸의 비유로도 말한다. 몸은 세포들이 끊임없이 자기를 내주어 산다. 공동체도 스스로 택한 희생으로 묶일 때 자란다(p.75).</p>
+<p>조직은 자기를 움직이는 영을 자각할 때 비로소 한 몸이 된다(p.84). 그러니 공동체가 물을 것은 「어떻게 유지할까」보다 「무엇이 우리를 움직이는가」다.</p>
+<h3>7. 소유와 노동: 내놓되, 공동체도 주인이 아니다</h3>
+<p>이 책에서 가장 불편한 대목이다. 공동체 생활은 처음부터 <strong>스스로 택한 가난, 함께 쓰는 재산, 함께하는 노동</strong>을 뜻했다(p.34). 근거는 예수다. 예수는 부자 청년에게 가진 것을 팔아 나누고 따르라 하셨고(<span class="wl-dead" title="위키 내부 링크">막 10:21</span>로 보인다), 제자들과 돈주머니 하나를 썼다(p.67).</p>
+<p>그런데 아놀드는 한 걸음 더 간다. 구성원은 벌이와 재산을 조건 없이 내놓는다. 그러나 <strong>공동체도 그 재산의 주인으로 자처하지 않는다</strong>(p.81). 맡아서 모두를 위해 쓸 뿐이다.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>주인</th>
+<th>흔한 위험</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>개인 소유</td>
+<td>나</td>
+<td>내 것을 지키려고 이웃을 잃는다</td>
+</tr>
+<tr>
+<td>집단 소유</td>
+<td>조직</td>
+<td>조직이 새 주인이 된다</td>
+</tr>
+<tr>
+<td>아놀드의 공유</td>
+<td>하나님 (개인도 공동체도 맡은 사람)</td>
+<td>온전한 합의라는 무거운 짐</td>
+</tr>
+</tbody>
+</table>
+<p>노동도 같은 자리에 있다. 사랑은 일로 드러나고 사랑 담긴 일은 성령에게서 온다(p.63). 머튼은 이것을 짧게 줄인다. 공동체란 결국 <strong>함께 일하는 것</strong>이며, 성령의 임재는 한 목적을 향해 같이 일하는 모습에서 보인다(p.124(추정)). 몸과 땅을 사랑하는 까닭도 여기 있다. 몸은 성령이 머무시는 곳이고, 땅은 하나님이 사람의 공동 노동에 맡기신 밭이다(p.76).</p>
+<p><a class="wl" href="../../b/%ED%95%98%EB%82%98%EB%8B%98%EC%9D%B4%EB%83%90%EB%8F%88%EC%9D%B4%EB%83%90_%EC%9E%90%EB%81%84%EC%97%98%EB%A5%84/">『하나님이냐 돈이냐』</a>에서 엘륄은 청지기라는 말이 자기 정당화로 굳는 것을 경계했다. 아놀드의 답은 개인의 태도가 아니라 <strong>구조</strong>다. 혼자서는 맡은 사람으로 살기 어려우니, 서로 주인이 되지 못하게 하는 삶의 짜임을 만든다.</p>
+<h3>8. 정의를 뒤집다: 요구가 아니라 내어 줌</h3>
+<p>아놀드는 정의가 권리를 요구해 채우는 데 있지 않다고 한다. 정의는 벼랑 끝에 선 사람에게 자신을 내줄 기회가 모두에게 열려 있다는 것이고, 남에게 모질게 요구할 때가 아니라 제 것을 기꺼이 내놓을 때 살아 있다(p.76).</p>
+<p>머리글은 이 글이 교회가 가난한 이들 편에 서는 것을 분명히 지지한다고 읽는다(p.13). 다만 아놀드가 가난한 사람의 권리를 부정하는 것으로 읽으면 곤란하다. 이 말이 향하는 곳은 <strong>가진 쪽의 자기 정의</strong>다. 권리를 빼앗긴 사람에게 건넬 말로 옮기면 뜻이 뒤집힌다.</p>
+<h3>9. 좌도 우도 아닌 자리: 해답으로서의 공동체</h3>
+<p>셋째 절은 공동체를 사회와 정치 문제의 해답이라고 부른다. 아놀드는 국제 평화와 재산 공유를 내건 정치 단체들과 목표가 겹친다는 것을 인정한다. 그러나 계급투쟁과는 선을 긋는다. 나라를 지키는 전쟁도, 노동자를 지키는 전쟁도 거절한다(p.60~61).</p>
+<p>머튼이 이 자리의 무게를 설명한다. 1920년대 독일에서 아놀드는 뒤에 나치가 될 국가사회주의자들과 공산주의자들 사이에 서 있었다. 그는 둘을 다 보고, 성령이 두 진영 너머에 계시니 우리도 넘어서야 한다고 보았다(p.119). 혁명도 이상주의 운동도 공동체를 향한 목마름은 드러냈지만 공동체를 세우지는 못했다(p.121).</p>
+<table>
+<thead>
+<tr>
+<th>쟁점</th>
+<th>거절</th>
+<th>대신 선택한 것</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>정치</td>
+<td>보수의 편, 급진의 편 (p.118(추정))</td>
+<td>세상에 관심을 두되 그리스도인으로 선다 (p.117)</td>
+</tr>
+<tr>
+<td>힘</td>
+<td>권력을 쓰는 일이 중심이 되는 운동 (p.118(추정))</td>
+<td>사랑이 있는 자리에 머무는 일 (p.120)</td>
+</tr>
+<tr>
+<td>폭력</td>
+<td>방어를 내건 전쟁까지 (p.61)</td>
+<td>하나님을 믿는 믿음에 기댄 비폭력 (p.120)</td>
+</tr>
+<tr>
+<td>전쟁의 뿌리</td>
+<td>자유라는 명분</td>
+<td>사람보다 재물을 앞세운 마음을 드러낸다 (p.102(추정)~103)</td>
+</tr>
+</tbody>
+</table>
+<p>머튼은 비폭력도 하나님께 기대지 않으면 시작조차 되지 않는다고 한다. 간디가 말했고 <span class="wl-dead" title="위키 내부 링크">마틴 루터 킹</span>이 실행한 것이 그것이다(p.120).</p>
+<p>이것은 중립이 아니다. 아놀드는 짓눌린 이들의 곤경을 돌보고 노동자들 곁에 서는 데 가장 센 힘이 든다고 쓴다(p.80(추정)). 편을 고르지 않는 것과 아무 데도 서지 않는 것은 다르다. 『<a class="wl" href="../../b/%EA%B8%B0%EB%8F%85%EC%8B%9C%EB%AF%BC%EC%9D%98%EC%82%AC%ED%9A%8C%EC%A0%81%EC%B1%85%EC%9E%84_%EC%9C%8C%EB%A6%AC%EC%97%84%ED%85%9C%ED%94%8C/">기독시민의 사회적 책임</a>』에서 템플이 교회가 말할 <strong>층위</strong>를 물었다면, 아놀드는 교회가 살아 보일 <strong>모양</strong>을 묻는다.</p>
+<h3>10. 하나님 나라의 징표: 세상을 향해 열린 집</h3>
+<p>공동체는 그 자체가 목적이 아니다. 맡은 일은 그리스도를 바라보고 온 교회와 장차 올 나라를 섬겨야 한다(p.84 앞 면). 독자적으로 서는 공동체일수록 자신이 하나의 거룩한 교회에 속한다는 자각이 깊어야 한다(p.79). 아놀드는 죽음을 앞두고 개인의 삶도 가정도, 자기가 세운 공동체마저도 작은 것이라고 썼다. 크고 무거운 것은 하나님과 그 나라다(p.52).</p>
+<p>머튼은 이것을 십자가로 옮긴다. 그리스도는 사랑으로 죽음을 이기셨고, 그 싸움을 잇는 현장이 공동체다(p.94(추정)~95). 바울이 말한 대로 하나님은 세상의 약한 것을 고르신다(<span class="wl-dead" title="위키 내부 링크">고전 1:26-31</span>). 그러니 공동체를 맡은 사람은 흠 있는 보통 사람들이다(p.96). 바탕은 민족도 계층도 아니고(<span class="wl-dead" title="위키 내부 링크">엡 2:11-22</span>, p.106), 우리는 가르는 사람들보다 품이 넓어야 한다(p.107).</p>
+<p>그래서 문은 바깥을 향해 열린다. 찾아오는 사람에게 참된 공동체를 만나게 하는 것이 우리가 줄 수 있는 가장 좋은 선물이다(p.104(추정)).</p>
+<h3>11. 관상: 이미 일어난 일을 알아차리기</h3>
+<p>머튼의 해설에서 표시한 마지막 대목은 뜻밖에 기도 이야기다. 관상은 특별한 생각이 아니라, 우리가 온전히 하나님께 속했고 하나님이 자신을 온전히 내주셨다는 것을 알아차리는 일이다(p.126). 그것은 이미 일어난 일인데 우리는 좀처럼 보지 못한다. 그래서 되풀이해 돌아가야 한다.</p>
+<p>바울도 성도들의 마음 눈이 밝아지기를 빌었다(<span class="wl-dead" title="위키 내부 링크">엡 1:15-21</span>, p.126~127). 희망은 있지만 보이지 않는다. 머튼은 기도를 소외에서 풀려나는 참된 자유로 부른다(p.128(추정)).</p>
+<p>앞의 열 절을 이 절이 묶는다. <strong>공동체는 우리가 만들어 내는 것이 아니라 알아차리고 응답하는 것</strong>이다. 나우웬이 참된 공동체를 외로움끼리의 매달림이 아니라 고독과 고독의 만남으로 본 것(<a class="wl" href="../../b/%EC%98%81%EC%84%B1%EC%88%98%EC%97%85_%ED%97%A8%EB%A6%AC%EB%82%98%EC%9A%B0%EC%9B%AC/">『영성수업』 노트</a>)과 같은 자리다.</p>
+<hr />
+<h2>다른 글과 함께 읽기</h2>
+<ul>
+<li><strong>개신교에 수도원의 자리를 이은 구조가 있는가.</strong> 「<a class="wl" href="../../t/%EC%88%98%EB%8F%84%EC%9B%90%EC%9A%B4%EB%8F%99/">수도원 운동</a>」이 열어 둔 물음이다. 규칙과 공동생활까지 이어받은 예로 브루더호프를 들 수 있다. 재산을 함께 쓰고, 날마다 모여 먹고 기도하고 결정한다(p.170). 다만 독신 서약이 아니라 가정을 품은 공동체라는 점이 다르다.</li>
+<li><strong>공동체가 우상이 될 때.</strong> 「<a class="wl" href="../../t/%EA%B3%B5%EB%8F%99%EC%B2%B4/">공동체</a>」 10절은 공동체조차 우상이 되면 안 된다고 적었다. 아놀드는 공동체가 없으면 안 된다고 하고, 같은 사람이 자기 공동체를 하찮다고 쓴다(p.52). 두 말이 함께 있어야 한다. 앞말만 들으면 울타리가 되고, 뒷말만 들으면 핑계가 된다.</li>
+<li><strong>화해의 공동체.</strong> <a class="wl" href="../../b/%ED%99%94%ED%95%B4%EC%9D%98%EC%A0%9C%EC%9E%90%EB%8F%84_%EC%B9%B4%ED%86%B5%EA%B3%A8%EB%A0%88%EB%9D%BC%EC%9D%B4%EC%8A%A4/">『화해의 제자도』</a>는 갈라진 세상에서 교회가 도리어 분열의 진원지가 될 수 있다고 경고한다. 머튼이 인종 차별이나 민족주의를 그리스도교와 묶는 일을 우상 숭배라고 비판한 것(p.107)과 겹친다.</li>
+</ul>
+<h2>목회적·실천적 적용</h2>
+<ul>
+<li><strong>갈등 중재의 첫 물음 바꾸기.</strong> 회의나 중재 자리에서 「누가 옳은가」로 들어가기 전에 「우리는 지금 하나님을 믿고 있는가」를 먼저 묻는다(p.115). 결정이 틀릴 수 있다는 것을 함께 인정하고 시작하면 이기고 지는 자리가 줄어든다.</li>
+<li><strong>학생 공동체에.</strong> 모임이 좋아서 모이는 단계와 부름받아 모이는 단계를 가르는 데 쓰기 좋다. 새 리더에게 후렴 한 문장만 주고 「당신이라면 뒤에 어떤 까닭을 붙이겠는가」를 쓰게 해 본다. 주제 글 「<a class="wl" href="../../t/CMF%EA%B3%B5%EB%8F%99%EC%B2%B4/">공동체로서의 CMF</a>」와 짝이 된다.</li>
+<li><strong>봉사자와 손님에게.</strong> 쓸모를 따지기 전에 두 가지를 묻는다. 나는 다가올 공동체에 맞는 사람으로 자라고 있는가, 여기서 내가 맡은 고유한 자리는 무엇인가(p.89).</li>
+<li><strong>의료인 공동체에.</strong> 잘 짜인 일과가 사랑 없음을 가려 줄 수 있다는 머튼의 말(p.99)은 병원에 그대로 옮겨진다. 절차가 완벽한 날일수록 한 사람을 인격으로 만났는지 돌아본다.</li>
+<li><strong>한국의 본보기.</strong> 후기가 꼽은 열 곳(동광원, 가나안농군학교, 예수원, 아바샬롬, 사랑방공동체, 보은예수마을, 민들레공동체, 한결공동체, 오두막공동체, 기독공동체 밝은누리, p.170)은 탐방이나 강의 사례의 출발점이 된다.</li>
+</ul>
+<h2>개인 적용 · 미해결 질문</h2>
+<ol>
+<li>재산을 함께 쓰지 않는 도시의 공동체는 이 책 앞에서 무엇을 할 수 있는가. 전부를 내놓는 삶과 아무것도 나누지 않는 삶 사이에 <strong>정직한 중간</strong>이 있는가.</li>
+<li>개인의 과제를 공동체가 정해 주고(p.41) 결정에는 온전한 합의를 요구할 때(p.81), 약한 사람의 반대는 어떻게 지켜지는가. 표시한 대목에는 공동체가 사람을 해칠 때의 이야기가 거의 없다.</li>
+<li>「누가 옳은가보다 우리는 믿고 있는가」가 <strong>잘못을 덮는 말</strong>로 쓰이지 않으려면 무엇이 더 필요한가. 피해가 있는 갈등에서는 옳고 그름을 먼저 가려야 할 때가 있다.</li>
+<li>방어를 위한 전쟁까지 거절하는 평화주의에 나는 동의하는가. 동의하지 않는다면 머튼이 말한 전쟁의 뿌리, 곧 사람보다 재물을 앞세우는 마음에는 어떻게 답할 것인가.</li>
+<li>공동체의 계보에 몬타누스주의까지 넣을 때, 성령의 운동과 열광을 가르는 기준은 무엇인가.</li>
+<li>내가 몸담은 공동체는 지금 무엇에 기대고 있는가. 제도인가, 친밀함인가, 믿음인가.</li>
+</ol>
+<hr />
+</article>
+<div class="tagrow"><span>#공동체</span><span>#브루더호프</span><span>#성령</span><span>#믿음</span><span>#소유와나눔</span><span>#노동</span><span>#평화</span><span>#비폭력</span><span>#초대교회</span><span>#관상</span></div>
+<footer>
+  <span>Obsidian LLM 위키 노트 원문 (자동 변환)</span>
+  <a href="../../">주제·북노트 탐색 →</a>
+</footer>
+</main></body></html>
